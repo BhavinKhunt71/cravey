@@ -33,9 +33,11 @@
     "keyword": "high protein meals for weight loss",
     "searchVolumeUS": "10k - 100k",
     "competition": "High",
-    "status": "pending",
+    "status": "published",
     "targetRecipe": "20-Minute Sheet Pan Honey Chipotle Chicken Bowls",
-    "primaryIntent": "High volume meal prep bowls with 45g protein and under 380 calories"
+    "primaryIntent": "High volume meal prep bowls with 45g protein and under 380 calories",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-meals-for-weight-loss",
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "kw-005",

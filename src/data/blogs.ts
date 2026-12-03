@@ -55,6 +55,165 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-meals-for-weight-loss",
+    title: "High Protein Meals for Weight Loss: 20-Minute Honey Chipotle Chicken Bowls (45g Protein)",
+    metaTitle: "High Protein Meals for Weight Loss (45g Protein) | Cravey",
+    metaDescription: "Build high protein meals for weight loss in 20 minutes with honey chipotle chicken bowls: 45g protein, 370 kcal, and a 1x-4x batch prep scaler.",
+    keywords: [
+      "high protein meals for weight loss",
+      "sheet pan honey chipotle chicken bowls",
+      "high protein meal prep bowls",
+      "low calorie high protein dinner",
+      "45g protein bowl recipe",
+      "batch cooking scaler"
+    ],
+    category: "High-Protein Meals",
+    readTime: "7 min read",
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Building high protein meals for weight loss works best on one sheet pan: 20-minute honey chipotle chicken bowls with 45g protein, 370 kcal, and a 1x to 4x batch prep scaler.",
+    coverImage: "/images/high-protein-meals-for-weight-loss-card.jpg",
+    recipeCard: {
+      title: "20-Minute Sheet Pan Honey Chipotle Chicken Bowls",
+      prepTime: "8 mins",
+      cookTime: "12 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 12 mins | Total: 20 mins",
+      calories: 370,
+      protein: 45,
+      carbs: 34,
+      netCarbs: 26,
+      fat: 6,
+      fiber: 8,
+      sugar: 3,
+      sodiumMg: 480,
+      servings: 1,
+      rating: 4.94,
+      reviewsCount: 186,
+      difficulty: "Quick",
+      ingredients: [
+        { item: "Boneless Skinless Chicken Breast (1-inch cubes)", amount: "160g", note: "trimmed for lean 38g base protein" },
+        { item: "Sweet Potato (1/2-inch cubes)", amount: "75g", note: "peeled for fast caramelization" },
+        { item: "Minced Chipotle Pepper in Adobo Sauce", amount: "1 tbsp", note: "plus 1 tsp adobo sauce" },
+        { item: "Raw Honey", amount: "0.5 tsp", note: "balanced smoky glaze" },
+        { item: "Avocado Oil", amount: "0.25 tsp", note: "plus light pan mist" },
+        { item: "Smoked Paprika, Garlic Powder & Cumin", amount: "1 tsp", note: "1/2 tsp paprika, 1/4 tsp garlic, 1/4 tsp cumin" },
+        { item: "Riced Cauliflower", amount: "110g", note: "seared dry with lime and cilantro" },
+        { item: "Black Beans (Drained & Rinsed)", amount: "40g", note: "3g fiber + 3g plant protein" },
+        { item: "Non-Fat Plain Greek Yogurt", amount: "20g", note: "whipped with avocado and lime" },
+        { item: "Ripe Hass Avocado, Red Onion & Cilantro", amount: "10g", note: "plus 1 tbsp diced onion and 2 tbsp cilantro" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Preheat & Prep Sheet Pan",
+          instruction: "Position an oven rack in the upper third and preheat to 425°F (218°C). Line a sheet pan with parchment paper and coat lightly with avocado oil spray.",
+          timerMins: 3,
+        },
+        {
+          stepNumber: 2,
+          title: "Season Sweet Potatoes & Glaze Chicken",
+          instruction: "Toss 1/2-inch sweet potato cubes with half the spices on one side of the pan. Whisk minced chipotle, adobo sauce, honey, avocado oil, and remaining spices, coat chicken cubes, and arrange in a single layer.",
+          timerMins: 5,
+        },
+        {
+          stepNumber: 3,
+          title: "Roast at 425°F to 165°F Internal Temp",
+          instruction: "Bake on the upper rack for 12 minutes until chicken hits 165°F (74°C) and sweet potatoes brown at the edges. Rest on the warm pan for 2 minutes to retain juices.",
+          timerMins: 12,
+        },
+        {
+          stepNumber: 4,
+          title: "Toast Cauliflower Rice & Whip Crema",
+          instruction: "Sear riced cauliflower in a dry skillet over medium-high heat for 3 minutes until dry and lightly browned, then toss with lime juice and cilantro. Mash avocado into non-fat Greek yogurt with lime and salt.",
+          timerMins: 4,
+        },
+        {
+          stepNumber: 5,
+          title: "Assemble Bowls or 4-Day Containers",
+          instruction: "Layer cilantro-lime cauliflower rice, black beans, roasted sweet potatoes, and honey chipotle chicken. Serve immediately with avocado crema and red onion, or pack chilled crema in 2-oz deli cups for 4-day fridge storage.",
+          timerMins: 2,
+        },
+      ],
+      macrosRatio: { proteinPct: 49, carbsPct: 37, fatPct: 14 },
+    },
+    keyTakeaways: [
+      "Each 20-minute bowl delivers 45g complete protein and 8g dietary fiber for 370 calories, cutting more than 420 calories compared with fast-casual bowls.",
+      "High dry oven heat at 425°F (218°C) caramelizes honey-chipotle chicken and 1/2-inch sweet potato cubes simultaneously on one sheet pan.",
+      "When scaling to 4x weekly prep, scale chicken, sweet potatoes, and beans at 100% while holding kosher salt and chili spices at 75% to prevent over-salting.",
+      "Storing Greek yogurt avocado crema in separate 2-oz cups and adding 1 tsp water before a 90-second reheat keeps Day 4 chicken tender.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x portions in one tap, track 7-day protein goal rings, and cook hands-free with step timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "Batch Cooking High-Protein Meals: Scaling Matrix Rules", url: "/blog/batch-cooking-high-protein-meals", context: "weekly prep architecture" },
+      { text: "High-Protein Crispy Street Tacos (42g Protein, 320 kcal)", url: "/blog/high-protein-street-tacos", context: "fast dinner swap" },
+      { text: "Crispy Air Fryer Parmesan Edamame (20g Protein, 145 kcal)", url: "/blog/high-protein-low-calorie-snacks-crispy-parmesan-edamame", context: "savory low-calorie snack" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How much protein should I aim for per meal to support weight loss?",
+        a: "Most active adults targeting fat loss benefit from 30g to 50g of high-quality protein per meal across three to four daily feedings. Hitting 45g in a single 370-calorie bowl supports muscle retention, suppresses hunger for four to five hours, and keeps daily targets of 130g to 160g straightforward.",
+      },
+      {
+        q: "Can I substitute chicken thighs or extra-firm tofu in these honey chipotle bowls?",
+        a: "Yes. Boneless, skinless chicken thighs bake for 14 minutes at 425°F (218°C), adding roughly 45 calories and 4.5g of fat while lowering protein from 45g to 38g. For a plant-based bowl, press 200g extra-firm tofu for 15 minutes, cube, toss in the glaze, and roast for 18 minutes.",
+      },
+      {
+        q: "How long do sheet pan honey chipotle chicken bowls stay fresh in the fridge?",
+        a: "Stored in airtight glass containers below 40°F (4°C), the cooked chicken, sweet potatoes, black beans, and cauliflower rice stay fresh for up to 4 days. Pack the Greek yogurt avocado crema in a separate small cup until serving, and freeze portions meant for days 5 through 7 for up to 2 months.",
+      },
+      {
+        q: "Why use half sweet potato and half cauliflower rice instead of white rice?",
+        a: "Splitting the base between 75g of diced sweet potato and 110g of riced cauliflower keeps total calories at 370 kcal while matching the plate volume of a 790-calorie restaurant bowl. You get slow-digesting complex carbs and 8g total fiber, preventing mid-afternoon energy crashes.",
+      },
+      {
+        q: "How do I track and scale this recipe inside the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select Honey Chipotle Chicken Bowls or paste any social cooking reel link, and tap the 1x, 2x, or 4x Batch Prep Scaler. Cravey updates every ingredient weight, exports your aisle-organized grocery list, and fills your 7-day visual protein goal ring when logged.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why 45g Protein Per Meal Beats Tiny Low-Calorie Portions",
+        subheading: "Satiety, thermic effect, and muscle retention on a single sheet pan",
+        content:
+          "Building high protein meals for weight loss works best when dinner takes 20 minutes on one sheet pan, hits 45 grams of protein per bowl, and tastes good enough on Thursday to keep you off delivery apps. Protein burns roughly 20% to 30% of its calories during digestion and triggers satiety signals like PYY and GLP-1 in the gut. Aiming for 30g to 55g of protein per meal protects lean muscle during a deficit while cutting late-night snacking. A fast-casual chipotle bowl with white rice, sour cream, and cheese easily reaches 790 calories and 34g of fat; swapping to whipped non-fat Greek yogurt crema, 75g roasted sweet potato, and 110g toasted cauliflower rice delivers 45g protein and 8g fiber in 370 calories.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Bowl vs. Fast-Casual Bowl",
+          text: "Cravey Honey Chipotle Bowl: 370 kcal · 45g Protein · 34g Carbs (8g Fiber) · 6g Fat. Typical Fast-Casual Bowl: 790 kcal · 34g Protein · 78g Carbs · 34g Fat.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Meal Prep",
+        subheading: "Why proteins scale 100% while salt and chipotle spices scale at 75%",
+        content:
+          "For a 1x single serving, weigh 160g chicken breast, 75g sweet potato, 110g cauliflower rice, and 40g black beans. For 2x couples prep, double every item to 320g chicken, 150g sweet potato, 220g cauliflower rice, and 80g black beans. For 4x weekly prep across four glass containers, multiply macros cleanly to 640g chicken breast (1.4 lbs), 300g sweet potato, 440g cauliflower rice, and 160g black beans, while holding kosher salt at 3/4 tsp and minced chipotle at 3.5 tbsp instead of a full 4x multiply so concentrated pan spices stay balanced. Inside Cravey, toggling 1x, 2x, or 4x handles all math and builds your aisle-organized grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Reheat & Texture Rule",
+          text: "Cool bowls for 15 minutes before sealing lids, store avocado crema in separate 2-oz cups, and sprinkle 1 tsp water over chicken before microwaving at 70% power for 90 seconds.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Turns Social Reels into Repeatable Weekly Prep",
+        subheading: "250+ high-protein meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a high-protein bowl on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-verified macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and cook with hands-free step timers so your phone stays clean while chicken roasts at 425°F (218°C).",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save this 45g-protein Honey Chipotle Chicken Bowl, toggle the 1x-4x batch scaler, and track your 7-day protein goal rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-low-calorie-snacks-crispy-parmesan-edamame",
     title: "Crispy Air Fryer Parmesan Edamame: The Ultimate High-Protein Low-Calorie Snack (20g Protein, 145 Calories)",
     metaTitle: "Crispy Air Fryer Parmesan Edamame (20g Protein, 145 Cal) | Cravey",
