@@ -53,9 +53,11 @@
     "keyword": "easy high protein meals",
     "searchVolumeUS": "10k - 100k",
     "competition": "Medium",
-    "status": "pending",
+    "status": "published",
     "targetRecipe": "15-Minute Creamy Garlic Parmesan Ground Turkey Skillet",
-    "primaryIntent": "One-pan dinner ready in 15 minutes with 40g protein"
+    "primaryIntent": "One-pan dinner ready in 15 minutes with 40g protein",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/easy-high-protein-meals",
+    "publishedAt": "2026-12-06"
   },
   {
     "id": "kw-007",

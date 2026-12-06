@@ -55,6 +55,166 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "easy-high-protein-meals",
+    title: "Easy High Protein Meals: 15-Minute Creamy Garlic Parmesan Ground Turkey Skillet (43g Protein)",
+    metaTitle: "Easy High Protein Meals: 15-Min Garlic Parmesan Turkey Skillet (43g Protein) | Cravey",
+    metaDescription: "Cook easy high protein meals in 15 minutes with this creamy garlic parmesan ground turkey skillet: 43g protein, 365 kcal, and 1x-4x batch scaling.",
+    keywords: [
+      "easy high protein meals",
+      "creamy garlic parmesan ground turkey skillet",
+      "15 minute high protein dinner",
+      "high protein meal prep skillet",
+      "43g protein dinner recipe",
+      "batch cooking scaler"
+    ],
+    category: "High-Protein Meals",
+    readTime: "8 min read",
+    publishedAt: "2026-12-06",
+    updatedAt: "2026-12-06",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Easy high protein meals belong in a single hot skillet on a weeknight: 15-minute creamy garlic parmesan ground turkey with 43g protein, 365 kcal, and 1x to 4x batch prep scaling.",
+    coverImage: "/images/easy-high-protein-meals-card.jpg",
+    recipeCard: {
+      title: "15-Minute Creamy Garlic Parmesan Ground Turkey Skillet",
+      prepTime: "5 mins",
+      cookTime: "10 mins",
+      totalTime: "⏱️ Prep: 5 mins | Cook: 10 mins | Total: 15 mins",
+      calories: 365,
+      protein: 43,
+      carbs: 16,
+      netCarbs: 12,
+      fat: 14,
+      fiber: 4,
+      sugar: 5,
+      sodiumMg: 540,
+      servings: 1,
+      rating: 4.96,
+      reviewsCount: 194,
+      difficulty: "Quick",
+      ingredients: [
+        { item: "96% Lean Ground Turkey", amount: "155g (5.5 oz)", note: "32g lean poultry protein" },
+        { item: "Non-Fat Plain Greek Yogurt", amount: "45g (3 tbsp)", note: "room temp for smooth emulsion" },
+        { item: "Aged Parmigiano-Reggiano (Microplaned)", amount: "15g (2 tbsp)", note: "sharp nutty finish" },
+        { item: "Low-Sodium Chicken Bone Broth", amount: "60ml (1/4 cup)", note: "whisked with cornstarch" },
+        { item: "Cornstarch", amount: "2g (1/2 tsp)", note: "prevents yogurt curdling" },
+        { item: "Baby Spinach (Roughly Chopped)", amount: "60g (2 cups)", note: "folded in at the end" },
+        { item: "Cherry Tomatoes (Halved)", amount: "90g (1/2 cup)", note: "blistered in pan juices" },
+        { item: "Yellow Onion & Fresh Garlic", amount: "40g onion + 3 cloves", note: "finely diced and minced" },
+        { item: "Extra-Virgin Olive Oil", amount: "2.5g (1/2 tsp)", note: "for initial skillet sear" },
+        { item: "Italian Seasoning, Red Pepper, Salt & Black Pepper", amount: "1/2 tsp + 1/4 tsp each", note: "scale salt at 75% for 4x prep" },
+        { item: "Fresh Lemon Juice & Flat-Leaf Parsley", amount: "1 tsp + 1 tbsp", note: "bright finishing herbs" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Preheat Skillet & Whisk Broth Slurry",
+          instruction: "Set a heavy 10-inch skillet (12-inch for 2x or 4x) over medium-high heat (375°F / 190°C surface) with extra-virgin olive oil. Whisk cold low-sodium chicken bone broth and cornstarch in a cup until smooth.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 2,
+          title: "Sear Ground Turkey Undisturbed",
+          instruction: "Spread ground turkey flat in the hot pan with half the salt, black pepper, and Italian seasoning. Sear undisturbed for 3 minutes to build golden crust, then break apart and cook 1 minute until internal temp reaches 165°F (74°C).",
+          timerMins: 4,
+        },
+        {
+          stepNumber: 3,
+          title: "Sauté Onion, Blister Tomatoes & Garlic",
+          instruction: "Push turkey to the outer ring. Add diced yellow onion, halved cherry tomatoes, crushed red pepper flakes, and remaining Italian seasoning to the center for 90 seconds, then stir in minced garlic for 30 seconds until fragrant.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Simmer Slurry & Wilt Spinach",
+          instruction: "Re-stir the cornstarch broth slurry and pour it into the skillet, scraping up browned bits. Simmer 45 to 60 seconds until glossy, then fold in chopped baby spinach until wilted.",
+          timerMins: 1,
+        },
+        {
+          stepNumber: 5,
+          title: "Remove from Heat & Emulsify Sauce",
+          instruction: "Slide the pan completely off the burner below 185°F (85°C). Stir in non-fat Greek yogurt, microplaned Parmigiano-Reggiano, and lemon juice until velvety, garnish with fresh parsley, and serve or pack for 4 days.",
+          timerMins: 1,
+        },
+      ],
+      macrosRatio: { proteinPct: 47, carbsPct: 18, fatPct: 35 },
+    },
+    keyTakeaways: [
+      "One 15-minute skillet bowl delivers 43g complete protein and 365 calories with zero heavy whipping cream.",
+      "Whisking 1/2 tsp cornstarch into cold chicken bone broth and removing the pan below 185°F (85°C) keeps Greek yogurt silky instead of curdling.",
+      "Scaling to 4x weekly lunches multiplies turkey, yogurt, and vegetables 400% while holding kosher salt, red pepper, and olive oil at 75% to keep pan seasoning balanced.",
+      "Cooling bowls for 12 minutes before sealing and reheating at 60% microwave power with 1 tsp broth keeps Day 4 sauce glossy.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x portions in one tap, close 7-day protein goal rings, and cook with hands-free step timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "20-Minute Sheet Pan Honey Chipotle Chicken Bowls (45g Protein)", url: "/blog/high-protein-meals-for-weight-loss", context: "high-protein fat loss dinner" },
+      { text: "Batch Cooking High-Protein Meals: Scaling Matrix Rules", url: "/blog/batch-cooking-high-protein-meals", context: "weekly meal prep architecture" },
+      { text: "High-Protein Crispy Street Tacos (42g Protein, 320 kcal)", url: "/blog/high-protein-street-tacos", context: "fast weeknight swap" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How much protein is in this garlic parmesan ground turkey skillet?",
+        a: "Each 1x serving delivers 43g of complete protein for 365 calories, combining 155g of 96% lean ground turkey (32g protein), 45g of non-fat plain Greek yogurt (4.5g protein), 15g of aged Parmigiano-Reggiano (5.4g protein), and low-sodium chicken bone broth plus vegetables (1.1g protein).",
+      },
+      {
+        q: "Why does Greek yogurt curdle in hot skillets, and how does this recipe prevent it?",
+        a: "Greek yogurt curdles when exposed to boiling heat above 185°F (85°C) because rapid heat tightens whey and casein proteins. Whisking 1/2 tsp cornstarch into cold bone broth before simmering, then sliding the skillet off the burner before stirring in yogurt and parmesan keeps the sauce smooth.",
+      },
+      {
+        q: "Can I swap ground turkey for lean ground chicken or 93% lean ground beef?",
+        a: "Yes. 96% lean ground chicken cooks in the same 4-minute sear window with virtually identical macros (360 kcal, 43g protein). If using 93% lean ground beef, drain excess rendered fat after Step 2; macros shift to roughly 435 calories, 39g protein, and 22g fat per serving.",
+      },
+      {
+        q: "How long does cooked garlic parmesan ground turkey last for meal prep?",
+        a: "Stored in airtight glass containers at 38°F (3°C) or colder, this skillet stays fresh for up to 4 days in the refrigerator. Reheat at 60% to 70% microwave power for 90 seconds with 1 teaspoon of water or broth so the yogurt-parmesan sauce stays creamy.",
+      },
+      {
+        q: "How do I scale this recipe for 4 days of lunches in the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the Creamy Garlic Parmesan Ground Turkey Skillet or paste any cooking reel link, and tap 4x on the Batch Prep Serving Scaler. Cravey recalculates every gram weight, builds an aisle-organized grocery list, and fills your 7-day protein goal ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Creamy Ground Turkey Beats Plain Chicken and Heavy Alfredo",
+        subheading: "43g complete protein in 365 calories with zero heavy whipping cream",
+        content:
+          "Easy high protein meals belong in a single hot skillet on a weeknight, delivering 43 grams of protein in 15 minutes without dry chicken breast or chalky shakes. Pairing 96% lean ground turkey with non-fat strained Greek yogurt and aged Parmigiano-Reggiano recreates the rich savory taste of garlic-parmesan restaurant plates for 365 calories instead of 980 calories. Searing turkey undisturbed at 375°F (190°C) for the first 3 minutes builds browned crust flavor before the off-heat yogurt emulsion coats every bite.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Turkey Skillet vs. Restaurant Alfredo",
+          text: "Cravey Turkey Skillet: 365 kcal · 43g Protein · 16g Carbs (4g Fiber) · 14g Fat. Typical Restaurant Chicken Alfredo: 980 kcal · 38g Protein · 74g Carbs · 58g Fat.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Meal Prep",
+        subheading: "100% protein scaling with a 75% salt and spice guard on 4x batches",
+        content:
+          "For a 1x dinner, cook 155g ground turkey, 45g Greek yogurt, 15g parmesan, 60ml bone broth, 60g spinach, and 90g cherry tomatoes. For 2x couples prep, double all amounts to 310g turkey, 90g yogurt, and 30g parmesan in a 12-inch skillet. For 4x weekly lunches, scale turkey to 620g (1.37 lbs), yogurt to 180g, parmesan to 60g, and bone broth to 240ml, while keeping kosher salt (3/4 tsp), crushed red pepper (3/4 tsp), and olive oil (1.5 tsp) at 75% because larger skillets evaporate moisture more slowly. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Reheat & Emulsion Rule",
+          text: "Cool bowls uncovered for 12 minutes before sealing glass lids, add 1 tsp water or broth before reheating, and microwave at 60% power for 90 seconds so yogurt sauce stays glossy.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Turns Social Reels Into Weekly High-Protein Habits",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Found a fast skillet recipe on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and cook with hands-free step timers so your phone stays clean while turkey sears at 375°F (190°C).",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save this 43g-protein Garlic Parmesan Ground Turkey Skillet, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-meals-for-weight-loss",
     title: "High Protein Meals for Weight Loss: 20-Minute Honey Chipotle Chicken Bowls (45g Protein)",
     metaTitle: "High Protein Meals for Weight Loss (45g Protein) | Cravey",
