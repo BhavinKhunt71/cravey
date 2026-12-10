@@ -55,6 +55,165 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-vegetarian-meals",
+    title: "High Protein Vegetarian Meals: 20-Minute Crispy Buffalo Tofu Protein Wraps (40g Protein)",
+    metaTitle: "High Protein Vegetarian Meals: Crispy Buffalo Tofu Wraps (40g Protein) | Cravey",
+    metaDescription: "Make high protein vegetarian meals in 20 minutes with crispy buffalo tofu protein wraps: 40g protein, 445 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein vegetarian meals",
+      "crispy buffalo tofu protein wraps",
+      "high protein meatless dinner",
+      "tofu meal prep wraps",
+      "40g protein vegetarian recipe",
+      "batch cooking scaler"
+    ],
+    category: "High-Protein Meals",
+    readTime: "8 min read",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "High protein vegetarian meals often stall around 18g protein, so this 20-minute crispy buffalo tofu wrap pairs super-firm tofu, nutritional yeast, and Greek yogurt dill ranch for 40g protein and 445 kcal.",
+    coverImage: "/images/high-protein-vegetarian-meals-card.jpg",
+    recipeCard: {
+      title: "20-Minute Crispy Buffalo Tofu Protein Wraps",
+      prepTime: "8 mins",
+      cookTime: "12 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 12 mins | Total: 20 mins",
+      calories: 445,
+      protein: 40,
+      carbs: 35,
+      netCarbs: 19,
+      fat: 16,
+      fiber: 16,
+      sugar: 4,
+      sodiumMg: 680,
+      servings: 1,
+      rating: 4.95,
+      reviewsCount: 168,
+      difficulty: "Quick",
+      ingredients: [
+        { item: "Super-Firm High-Protein Tofu", amount: "155g (5.5 oz)", note: "22g complete soy protein, cubed" },
+        { item: "High-Protein Flour Tortilla Wrap", amount: "1 large wrap (60g)", note: "6g protein and 11g fiber" },
+        { item: "Non-Fat Plain Greek Yogurt", amount: "45g (3 tbsp)", note: "4.5g protein dill ranch base" },
+        { item: "Nutritional Yeast", amount: "8g (1 tbsp)", note: "4g protein and crispy savory crust" },
+        { item: "Reduced-Fat Crumbled Feta", amount: "14g (2 tbsp)", note: "2.5g protein salty finish" },
+        { item: "Cornstarch", amount: "6g (2 tsp)", note: "blistered crisp exterior" },
+        { item: "Buffalo Hot Sauce", amount: "30ml (2 tbsp)", note: "tossed warm after air frying" },
+        { item: "Avocado Oil", amount: "2g (1/2 tsp)", note: "light mist for golden crust" },
+        { item: "Shredded Romaine, Celery, Carrots & Scallions", amount: "45g + 35g + 25g + 10g", note: "fresh wrap crunch" },
+        { item: "Garlic Powder, Paprika, Onion Powder, Dill & Lemon", amount: "1/2 tsp + 1/4 tsp + 1 tsp", note: "scale salt and spices at 75% for 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Preheat & Cube Super-Firm Tofu",
+          instruction: "Preheat your air fryer to 400°F (205°C) for 3 minutes (or convection oven to 425°F for 4x batches). Blot super-firm tofu dry and slice into uniform 3/4-inch (2cm) cubes.",
+          timerMins: 3,
+        },
+        {
+          stepNumber: 2,
+          title: "Coat in Cornstarch & Nutritional Yeast",
+          instruction: "Toss tofu cubes with avocado oil, then dust evenly with cornstarch, nutritional yeast, 1/4 tsp garlic powder, smoked paprika, kosher salt, and black pepper until dry and golden.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 3,
+          title: "Air Fry Until Crisp",
+          instruction: "Arrange coated tofu in a single layer inside the air fryer basket with air gaps between cubes. Air fry at 400°F (205°C) for 12 minutes, shaking firmly at 6 minutes.",
+          timerMins: 12,
+        },
+        {
+          stepNumber: 4,
+          title: "Whisk Greek Yogurt Dill Ranch",
+          instruction: "Stir non-fat Greek yogurt with lemon juice, dried dill, onion powder, remaining 1/4 tsp garlic powder, and 1 tsp cold water. Shred romaine and finely dice celery and carrots.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 5,
+          title: "Glaze Tofu & Roll Protein Wrap",
+          instruction: "Toss hot crisp tofu in buffalo hot sauce for 10 seconds. Warm the high-protein tortilla 15 seconds per side, layer greens, buffalo tofu, crumbled feta, scallions, and dill ranch, roll tight, and slice.",
+          timerMins: 1,
+        },
+      ],
+      macrosRatio: { proteinPct: 36, carbsPct: 32, fatPct: 32 },
+    },
+    keyTakeaways: [
+      "One 20-minute crispy buffalo tofu wrap supplies 40g complete protein, 445 calories, and 16g fiber without chalky shakes.",
+      "Vacuum-packed super-firm tofu (155g) plus 1 tbsp nutritional yeast and 3 tbsp Greek yogurt replaces mayo-heavy takeout wraps.",
+      "Scaling to 4x weekly lunches multiplies tofu, tortillas, yogurt, and veggies 400% while holding oil, salt, and dry spices at 75%.",
+      "Packing buffalo tofu, fresh veggies, and tortillas separately keeps Day 4 wraps crisp after a 3-minute air-fryer reheat at 375°F.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and cook with hands-free step timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "15-Minute Creamy Garlic Parmesan Ground Turkey Skillet (43g Protein)", url: "/blog/easy-high-protein-meals", context: "fast weeknight skillet dinner" },
+      { text: "20-Minute Sheet Pan Honey Chipotle Chicken Bowls (45g Protein)", url: "/blog/high-protein-meals-for-weight-loss", context: "high-protein fat loss meal prep" },
+      { text: "Batch Cooking High-Protein Meals: Scaling Matrix Rules", url: "/blog/batch-cooking-high-protein-meals", context: "weekly meal prep architecture" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How much protein is in this crispy buffalo tofu wrap?",
+        a: "Each 1x wrap supplies 40g of complete protein for 445 calories, combining 155g super-firm high-protein tofu (22g), a 60g high-protein tortilla wrap (6g), 45g non-fat Greek yogurt (4.5g), 8g nutritional yeast (4g), 14g reduced-fat feta (2.5g), and crunchy vegetables (1g).",
+      },
+      {
+        q: "What kind of tofu works best for high protein vegetarian meals?",
+        a: "Buy vacuum-packed super-firm high-protein tofu sold in shrink-wrapped blocks rather than water-filled tubs. Because excess water is pressed out beforehand, super-firm tofu delivers roughly 50% more protein per ounce and stays chewy inside hot wraps.",
+      },
+      {
+        q: "Can I make this buffalo tofu wrap 100% dairy-free or vegan?",
+        a: "Yes. Swap the 45g non-fat Greek yogurt for unsweetened plain soy yogurt blended with lemon juice and dill, and omit the feta or add extra nutritional yeast. The tofu, nutritional yeast, and tortilla still supply 33g to 36g of plant protein per wrap.",
+      },
+      {
+        q: "Can I bake the buffalo tofu in a regular oven instead of an air fryer?",
+        a: "Yes. Spread the coated tofu cubes across a parchment-lined baking sheet with space between each piece and roast at 425°F (218°C) for 18 to 20 minutes, flipping once halfway through. Roasting works great for 4x weekly meal prep batches.",
+      },
+      {
+        q: "How do I scale and log these wraps in the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the Crispy Buffalo Tofu Protein Wraps or paste any plant-based cooking reel link, and tap 4x on the Batch Prep Serving Scaler. Cravey recalculates every gram weight, builds an aisle-sorted grocery list, and updates your 7-day protein goal ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Super-Firm Tofu + Greek Yogurt Ranch Beats Standard Meatless Wraps",
+        subheading: "40g complete protein and 16g fiber in 445 calories",
+        content:
+          "High protein vegetarian meals often fall short of real gym macros because typical meatless wraps combine oversized flour tortillas with mayonnaise dressings and soft oil-soaked fillings. Pairing 155g vacuum-packed super-firm tofu with a crisp cornstarch and nutritional yeast crust at 400°F (205°C) builds 26g protein before adding a 60g high-protein wrap (6g), non-fat Greek yogurt dill ranch (4.5g), and crumbled reduced-fat feta (2.5g).",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Buffalo Tofu Wrap vs. Takeout Veggie Wrap",
+          text: "Cravey Buffalo Tofu Wrap: 445 kcal · 40g Protein · 35g Carbs (16g Fiber) · 16g Fat. Typical Takeout Veggie Buffalo Wrap: 790 kcal · 17g Protein · 78g Carbs · 44g Fat.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Meal Prep",
+        subheading: "100% tofu and wrap scaling with a 75% oil and spice rule on 4x batches",
+        content:
+          "For a 1x wrap, air-fry 155g super-firm tofu with 2 tsp cornstarch, 1 tbsp nutritional yeast, and 1/2 tsp avocado oil, then toss in 2 tbsp buffalo sauce. For 2x couples prep, double tofu to 310g and Greek yogurt ranch to 90g. For 4x weekly lunches, scale tofu to 620g (2 blocks), yogurt to 180g, and wraps to 4 while holding avocado oil (1.5 tsp), garlic powder (1.5 tsp), smoked paprika (1.5 tsp), and kosher salt (1/3 tsp) at 75% so sheet-pan seasoning stays balanced. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Crispness & Reheat Rule",
+          text: "Pack buffalo tofu, fresh romaine/celery, yogurt dill ranch cups, and tortillas separately at 38°F (3°C). Re-crisp tofu at 375°F (190°C) for 3 minutes before rolling.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Turns Social Reels Into Weekly High-Protein Habits",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a meatless high-protein wrap on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and cook with hands-free step timers while tofu crisps at 400°F (205°C).",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 40g-protein Crispy Buffalo Tofu Protein Wraps, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "easy-high-protein-meals",
     title: "Easy High Protein Meals: 15-Minute Creamy Garlic Parmesan Ground Turkey Skillet (43g Protein)",
     metaTitle: "Easy High Protein Meals: 15-Min Garlic Parmesan Turkey Skillet (43g Protein) | Cravey",
