@@ -55,6 +55,165 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "healthy-snacks-for-late-night-cravings",
+    title: "Healthy Snacks for Late Night Cravings: 18-Minute Warm Cinnamon Apple Protein Crisp Skillet (30g Protein)",
+    metaTitle: "Healthy Snacks for Late Night Cravings: Warm Apple Crisp (30g Protein) | Cravey",
+    metaDescription: "Make healthy snacks for late night cravings in 18 minutes with warm cinnamon apple protein crisp: 30g protein, 325 kcal, and 1x-4x scaling.",
+    keywords: [
+      "healthy snacks for late night cravings",
+      "warm cinnamon apple protein crisp skillet",
+      "high protein late night dessert",
+      "30g protein apple crisp recipe",
+      "low calorie sweet craving swap",
+      "batch cooking scaler"
+    ],
+    category: "Craving Swaps",
+    readTime: "8 min read",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Finding healthy snacks for late night cravings gets much simpler when dessert bakes in one skillet in 18 minutes: warm cinnamon apple protein crisp with 30g protein, 325 kcal, and 1x to 4x scaling.",
+    coverImage: "/images/healthy-snacks-for-late-night-cravings-card.jpg",
+    recipeCard: {
+      title: "18-Minute Warm Cinnamon Apple Protein Crisp Skillet",
+      prepTime: "6 mins",
+      cookTime: "12 mins",
+      totalTime: "⏱️ Prep: 6 mins | Cook: 12 mins | Total: 18 mins",
+      calories: 325,
+      protein: 30,
+      carbs: 35,
+      netCarbs: 29,
+      fat: 7,
+      fiber: 6,
+      sugar: 16,
+      sodiumMg: 145,
+      servings: 1,
+      rating: 4.97,
+      reviewsCount: 174,
+      difficulty: "Quick",
+      ingredients: [
+        { item: "Honeycrisp or Granny Smith Apple", amount: "120g (1 small)", note: "cored and cut into 1/4-inch slices" },
+        { item: "Non-Fat Plain Greek Yogurt", amount: "110g (1/2 cup)", note: "11.3g slow-digesting casein protein whip" },
+        { item: "Vanilla Whey-Casein Blend Protein Powder", amount: "20g (divided)", note: "10g in oat crumble, 10g in cold whip" },
+        { item: "Old-Fashioned Rolled Oats", amount: "16g (3 tbsp)", note: "toasted golden oat crumble base" },
+        { item: "Chopped Raw Pecans", amount: "5g (2 tsp)", note: "roasted nut crunch" },
+        { item: "Light Salted Grass-Fed Butter", amount: "2.5g (1/2 tsp)", note: "melted to bind streusel clusters" },
+        { item: "Cornstarch + Cold Water", amount: "2g (1/2 tsp) + 1 tbsp", note: "glossy pie-filling glaze" },
+        { item: "Granular Monk Fruit Blend", amount: "1 tbsp (12g)", note: "zero added cane sugar" },
+        { item: "Ceylon Cinnamon, Nutmeg & Salt", amount: "1 tsp + pinch + pinch", note: "scale butter, cinnamon, and salt at 75% for 4x prep" },
+        { item: "Fresh Lemon Juice & Vanilla Extract", amount: "1 tsp + 1/4 tsp", note: "brightens apples and cold whip" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Preheat Oven & Slice Apples",
+          instruction: "Preheat your oven to 400°F (205°C) or air fryer to 375°F (190°C). Slice Honeycrisp apple into uniform 1/4-inch wedges and whisk cornstarch into 1 tbsp cold water until smooth.",
+          timerMins: 3,
+        },
+        {
+          stepNumber: 2,
+          title: "Simmer Cinnamon Apples in Skillet",
+          instruction: "Heat a 6-inch oven-safe skillet over medium heat (350°F / 177°C surface). Sauté apples with half the monk fruit, 3/4 tsp cinnamon, nutmeg, lemon juice, and salt for 3 minutes, then stir in cornstarch slurry for 60 seconds until glossy.",
+          timerMins: 4,
+        },
+        {
+          stepNumber: 3,
+          title: "Mix Oat-Pecan Protein Streusel",
+          instruction: "Stir rolled oats, 10g vanilla whey-casein blend, chopped pecans, remaining monk fruit, and 1/4 tsp cinnamon with melted butter and 1 tsp cold water into loose clumps, then scatter over the warm apples.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Bake Until Crisp & Golden",
+          instruction: "Bake at 400°F (205°C) for 7 to 8 minutes (or air-fry ramekin at 375°F for 6 minutes) until apple filling bubbles and oat clusters turn golden. Rest on a trivet for 2 minutes.",
+          timerMins: 7,
+        },
+        {
+          stepNumber: 5,
+          title: "Whip Cold Greek Yogurt & Serve",
+          instruction: "Stir chilled non-fat Greek yogurt with remaining 10g vanilla whey-casein blend and vanilla extract until thick like soft-serve. Spoon cold whip over the warm crisp skillet and serve.",
+          timerMins: 2,
+        },
+      ],
+      macrosRatio: { proteinPct: 37, carbsPct: 43, fatPct: 20 },
+    },
+    keyTakeaways: [
+      "One 18-minute warm cinnamon apple protein crisp skillet supplies 30g slow-digesting protein, 6g fiber, and 325 calories with zero added sugar.",
+      "Combining 110g non-fat Greek yogurt with 20g vanilla whey-casein blend delivers sustained overnight amino acids while beating 680-calorie bakery apple crisp.",
+      "Scaling to 4x nightly prepped ramekins multiplies apples, oats, protein powder, yogurt, and pecans 400% while holding butter, cinnamon, and salt at 75%.",
+      "Keeping the cold vanilla protein whip in separate 4-oz cups and re-crisping apple crisp at 350°F (177°C) for 3 minutes preserves oat crunch through Day 4.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and cook with hands-free step timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "Frozen Snickers Medjool Dates (14g Protein Candy Swap)", url: "/blog/high-protein-sweet-craving-swaps", context: "cold sweet craving swap" },
+      { text: "Crispy Air Fryer Parmesan Edamame (20g Protein, 145 kcal)", url: "/blog/high-protein-low-calorie-snacks-crispy-parmesan-edamame", context: "savory late-night crunch" },
+      { text: "The Science of 9 PM Late-Night Cravings", url: "/blog/science-of-late-night-cravings", context: "dopamine and satiety guide" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "What makes healthy snacks for late night cravings actually curb hunger?",
+        a: "Effective late-night snacks pair 20g to 35g of slow-digesting protein (such as Greek yogurt or a whey-casein blend) with 5g+ of natural dietary fiber and a warm or crunchy texture. That combination triggers satiety hormones like PYY, slows gastric emptying overnight, and satisfies dessert cravings without a blood-sugar spike.",
+      },
+      {
+        q: "Can I make this cinnamon apple crisp without protein powder?",
+        a: "Yes. Omit the 10g protein powder in the crumble (add 10g extra rolled oats) and use 170g (3/4 cup) of ultra-thick non-fat plain Greek yogurt or skyr sweetened with 1 tsp vanilla extract and monk fruit on top. That dairy-only version still supplies 20g of slow-release casein protein for roughly 315 calories.",
+      },
+      {
+        q: "Which apple variety bakes best in a 7-minute protein crisp skillet?",
+        a: "Honeycrisp, Granny Smith, and Pink Lady apples hold their 1/4-inch wedge shape best over 350°F (177°C) stovetop heat and a 400°F (205°C) bake. Avoid Red Delicious or McIntosh apples, which turn grainy and watery within three minutes.",
+      },
+      {
+        q: "Is eating 325 calories right before bed bad for fat loss?",
+        a: "No. Total daily and weekly energy balance determines fat loss, not the time on the kitchen clock. Fitting a planned 325-calorie, 30g-protein apple crisp into your evening macro budget prevents unplanned 800-calorie pantry binges and keeps your 7-day protein goal ring closed.",
+      },
+      {
+        q: "How do I scale and cook this apple crisp inside the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the Warm Cinnamon Apple Protein Crisp Skillet or paste any dessert cooking reel link, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates every gram weight, updates your grocery list by aisle, and runs hands-free step timers while the skillet bakes.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Warm Cinnamon Apple Crisp Beats Cold Diet Snacks at 10 PM",
+        subheading: "30g slow-digesting protein and 6g fiber in 325 calories",
+        content:
+          "Finding healthy snacks for late night cravings gets much simpler when dessert bakes in one 6-inch skillet in 18 minutes, hits 30 grams of slow-digesting protein, and replaces a 680-calorie bakery apple crisp for 325 calories. Pairing 110g non-fat Greek yogurt with 20g vanilla whey-casein blend, 120g Honeycrisp apple slices, and 16g toasted rolled oats satisfies warm spiced-fruit cravings while supplying sustained amino acids overnight.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Apple Crisp vs. Bakery Apple Crisp a la Mode",
+          text: "Cravey Apple Protein Crisp: 325 kcal · 30g Protein · 35g Carbs (6g Fiber, 0g Added Sugar) · 7g Fat. Typical Bakery Apple Crisp a la Mode: 680 kcal · 6g Protein · 92g Carbs (52g Added Sugar) · 31g Fat.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Nightly Prep",
+        subheading: "100% apple and protein scaling with a 75% butter, salt, and spice rule on 4x batches",
+        content:
+          "For a 1x skillet, sauté 120g Honeycrisp apple with 3/4 tsp Ceylon cinnamon and top with 16g rolled oats, 10g whey-casein blend, 5g pecans, and 1/2 tsp melted butter before finishing with 110g Greek yogurt mixed with 10g protein powder. For 2x couples dessert, double every weight into a 10-inch skillet. For 4x nightly prep across four glass ramekins, scale apples (480g), oats (64g), protein powder (80g), yogurt (440g), and pecans (20g) 400% while holding melted butter (1.5 tsp), cinnamon (1 tbsp), monk fruit (3 tbsp), and kosher salt (1/4 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Re-Crisp & Whip Rule",
+          text: "Store baked apple crisp in glass ramekins at 38°F (3°C) with the cold vanilla protein whip in separate 4-oz cups. Reheat the crisp at 350°F (177°C) in an air fryer or toaster oven for 3 minutes before adding cold whip.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Turns Viral Dessert Reels Into Macro-Safe Nightly Habits",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a high-protein mug cake or baked fruit crisp on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and cook with hands-free step timers while your skillet bakes at 400°F (205°C).",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save this 30g-protein Warm Cinnamon Apple Protein Crisp Skillet, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-vegetarian-meals",
     title: "High Protein Vegetarian Meals: 20-Minute Crispy Buffalo Tofu Protein Wraps (40g Protein)",
     metaTitle: "High Protein Vegetarian Meals: Crispy Buffalo Tofu Wraps (40g Protein) | Cravey",

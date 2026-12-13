@@ -44,9 +44,11 @@
     "keyword": "healthy snacks for late night cravings",
     "searchVolumeUS": "1k - 10k",
     "competition": "Medium",
-    "status": "pending",
+    "status": "published",
     "targetRecipe": "Warm Cinnamon Apple Protein Crisp Skillet",
-    "primaryIntent": "Warm comfort food dessert to curb 10 PM refrigerator raiding"
+    "primaryIntent": "Warm comfort food dessert to curb 10 PM refrigerator raiding",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/healthy-snacks-for-late-night-cravings",
+    "publishedAt": "2026-12-13"
   },
   {
     "id": "kw-006",
