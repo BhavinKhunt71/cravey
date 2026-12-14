@@ -24,9 +24,11 @@
     "keyword": "low calorie protein bars",
     "searchVolumeUS": "1k - 10k",
     "competition": "High",
-    "status": "pending",
+    "status": "published",
     "targetRecipe": "No-Bake Fudge Brownie Protein Bars (Store-bought Bar Dupe)",
-    "primaryIntent": "Homemade no-bake chocolate fudge bars with 18g protein and 120 calories"
+    "primaryIntent": "Homemade no-bake chocolate fudge bars with 18g protein and 120 calories",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/low-calorie-protein-bars",
+    "publishedAt": "2026-12-14"
   },
   {
     "id": "kw-004",

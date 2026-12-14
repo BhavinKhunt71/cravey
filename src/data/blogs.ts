@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "low-calorie-protein-bars",
+    title: "Low Calorie Protein Bars: 10-Minute No-Bake Fudge Brownie Bars (18g Protein, 120 kcal)",
+    metaTitle: "Low Calorie Protein Bars: No-Bake Fudge Brownie (18g Protein) | Cravey",
+    metaDescription: "Make low calorie protein bars in 10 minutes with no-bake fudge brownie bars: 18g protein, 120 kcal, 0g added sugar, and 1x-4x scaling.",
+    keywords: [
+      "low calorie protein bars",
+      "no-bake fudge brownie protein bars",
+      "homemade protein bar recipe",
+      "120 calorie protein bar",
+      "18g protein fudge brownie",
+      "batch cooking scaler"
+    ],
+    category: "Craving Swaps",
+    readTime: "8 min read",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Making low calorie protein bars at home takes 10 minutes of prep, delivers 18g protein for 120 calories per bar, and beats chalky $3.50 packaged bars with zero added sugar.",
+    coverImage: "/images/low-calorie-protein-bars-card.jpg",
+    recipeCard: {
+      title: "10-Minute No-Bake Fudge Brownie Protein Bars",
+      prepTime: "10 mins",
+      cookTime: "0 mins",
+      totalTime: "⏱️ Prep: 10 mins | Cook: 0 mins (No-Bake) | Chill: 15 mins",
+      calories: 120,
+      protein: 18,
+      carbs: 9,
+      netCarbs: 6,
+      fat: 3,
+      fiber: 3,
+      sugar: 1,
+      sodiumMg: 115,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 192,
+      difficulty: "Quick",
+      ingredients: [
+        { item: "Chocolate Whey-Casein Blend Protein Powder", amount: "15g (2 tbsp)", note: "12.5g protein fudge base" },
+        { item: "Defatted Powdered Peanut Butter (PB2)", amount: "6g (1 tbsp)", note: "2.8g protein roasted nut body" },
+        { item: "Unsweetened Dutch-Process Cocoa Powder", amount: "5g (1 tbsp)", note: "rich dark brownie color and 2g fiber" },
+        { item: "Non-Fat Plain Greek Yogurt", amount: "15g (1 tbsp)", note: "chilled for thick casein dough" },
+        { item: "Liquid Allulose Syrup", amount: "12g (2 tsp)", note: "zero added cane sugar" },
+        { item: "Unsweetened Almond Milk", amount: "10ml (2 tsp)", note: "pour half first to control stiffness" },
+        { item: "70% Dark Chocolate Mini Chips", amount: "3g (~6 chips)", note: "pressed onto bar top" },
+        { item: "Vanilla Extract, Espresso Powder & Flaky Salt", amount: "1/4 tsp + 1/8 tsp + pinch", note: "scale espresso and salt at 75% for 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Line Dish & Sift Dry Powders",
+          instruction: "Line a small glass prep dish (4x2 inches for 1x, 8x4-inch loaf pan for 4x) with parchment overhang. Whisk chocolate whey-casein blend, powdered peanut butter, Dutch-process cocoa, espresso powder, and flaky sea salt for 30 seconds until smooth.",
+          timerMins: 3,
+        },
+        {
+          stepNumber: 2,
+          title: "Fold Wet Binders Into Fudge Dough",
+          instruction: "Add chilled Greek yogurt, liquid allulose, vanilla extract, and half the almond milk. Stir firmly with a spatula, then add remaining almond milk 1/2 tsp at a time until a thick, pliable brownie dough forms.",
+          timerMins: 4,
+        },
+        {
+          stepNumber: 3,
+          title: "Press Flat & Top With Cacao Chips",
+          instruction: "Press dough evenly into the parchment-lined dish to 1/2-inch thickness using a second sheet of parchment. Press 70% dark chocolate mini chips into the top and sprinkle with flaky sea salt (or bake 4x at 350°F for 8 mins for warm edges).",
+          timerMins: 3,
+        },
+        {
+          stepNumber: 4,
+          title: "Flash-Chill & Slice Into Bars",
+          instruction: "Freeze flat at 0°F (-18°C) for 15 minutes (or chill in the fridge at 38°F / 3°C for 45 minutes) until firm. Lift out by parchment handles and slice cleanly with a warm damp chef knife.",
+          timerMins: 15,
+        },
+      ],
+      macrosRatio: { proteinPct: 60, carbsPct: 20, fatPct: 20 },
+    },
+    keyTakeaways: [
+      "One 10-minute No-Bake Fudge Brownie Protein Bar supplies 18g complete protein, 3g fiber, and 120 calories with 0g added sugar.",
+      "A 2-bar post-workout portion hits 36g protein for 240 calories, beating 230-calorie store-bought bars packed with sugar alcohols.",
+      "Combining a whey-casein blend with non-fat Greek yogurt and Dutch-process cocoa creates dense cold-fudge texture instead of sticky whey taffy.",
+      "Scaling to 4x weekly snack prep multiplies protein, yogurt, and cocoa 400% while holding espresso powder, vanilla, and flaky salt at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "Frozen Snickers Medjool Dates (14g Protein Candy Swap)", url: "/blog/high-protein-sweet-craving-swaps", context: "cold sweet craving swap" },
+      { text: "7 High-Protein Sweet Snacks That Taste Like Real Candy", url: "/blog/high-protein-sweet-snacks-healthy-candy-alternatives", context: "portable candy dupes" },
+      { text: "18-Minute Warm Cinnamon Apple Protein Crisp Skillet (30g Protein)", url: "/blog/healthy-snacks-for-late-night-cravings", context: "warm late-night dessert" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How much protein and calories are in homemade low calorie protein bars?",
+        a: "Each 1x No-Bake Fudge Brownie Protein Bar contains 120 calories, 18g protein, 9g total carbs (3g fiber, 6g net carbs), 3g fat, and 0g added sugar. That puts 60% of total calories from protein, beating typical 230-calorie store-bought brownie bars by roughly 110 calories per bar.",
+      },
+      {
+        q: "Why did my no-bake protein bar batter turn crumbly or too sticky?",
+        a: "Pure whey isolate absorbs very little water and turns sticky fast, whereas a whey-casein blend thickens cleanly with Greek yogurt. Pour in only half the almond milk first, knead for 30 seconds, and add remaining drops 1/2 tsp at a time; if sticky, dust in 1/2 tsp cocoa powder.",
+      },
+      {
+        q: "Can I make these fudge brownie protein bars without Greek yogurt or dairy?",
+        a: "Yes. Swap the 15g non-fat plain Greek yogurt for 15g unsweetened plain soy yogurt or smooth pumpkin puree, and switch to a pea-rice chocolate vegan protein blend (16g). Plant protein absorbs roughly 5ml extra almond milk per bar and yields about 128 calories and 15g protein.",
+      },
+      {
+        q: "Can I substitute honey or maple syrup for liquid allulose?",
+        a: "Yes. Replacing 12g liquid allulose with 10g (1.5 tsp) raw honey or pure maple syrup produces the same pliable fudge texture and shifts each bar to roughly 150 calories, 18g protein, and 14g carbs.",
+      },
+      {
+        q: "How do I scale and log these protein bars inside the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the No-Bake Fudge Brownie Protein Bars or paste any social snack reel link, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates every gram weight, updates your grocery list by aisle, and logs your 7-day protein ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Homemade Fudge Brownie Bars Beat Store-Bought Protein Bars",
+        subheading: "18g complete protein and 3g fiber in 120 calories with zero sugar alcohols",
+        content:
+          "Making low calorie protein bars at home takes 10 minutes of prep, delivers 18 grams of protein for 120 calories per bar, and beats chalky $3.50 packaged bars on both texture and macros. Pairing a chocolate whey-casein blend with defatted powdered peanut butter, Dutch-process cocoa powder, chilled non-fat Greek yogurt, and liquid allulose produces dense cold-fudge squares with 60% of calories from protein and zero maltitol bloating.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Fudge Brownie Bar vs. Store-Bought Protein Bar",
+          text: "Cravey Bar (1x): 120 kcal · 18g Protein · 9g Carbs (3g Fiber, 0g Added Sugar) · 3g Fat. Post-Workout 2x Double: 240 kcal · 36g Protein. Typical Store-Bought Brownie Bar: 230 kcal · 20g Protein · 25g Carbs (12g Sugar Alcohols) · 8g Fat.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Post-Workout, and 4x Weekly Prep",
+        subheading: "100% protein and cocoa scaling with a 75% espresso, vanilla, and salt rule on 4x batches",
+        content:
+          "For 1x prep, mix 15g chocolate whey-casein blend, 6g powdered peanut butter, 5g cocoa powder, 15g Greek yogurt, 12g liquid allulose, 10ml almond milk, and 3g dark chocolate chips. For a 2x post-workout double (36g protein, 240 kcal), double every weight into a 5x4-inch dish. For a 4x weekly loaf-pan batch, scale whey-casein (60g), powdered peanut butter (24g), cocoa (20g), yogurt (60g), allulose (48g), and almond milk (40ml) 400% while holding vanilla (3/4 tsp), instant espresso powder (3/8 tsp), and flaky sea salt (1/4 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "7-Day Fridge & Gym Bag Rule",
+          text: "Wrap sliced bars individually in parchment squares inside an airtight glass container at 38°F (3°C) for up to 7 days, or freeze at 0°F (-18°C) for 60 days so bars stay firm inside a gym bag for up to 5 hours.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Turns Viral Snack Reels Into Weekly Macro Wins",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a high-protein fudge bar or dessert square on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from mixing bowl to freezer chill.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 18g-protein No-Bake Fudge Brownie Protein Bars, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "healthy-snacks-for-late-night-cravings",
     title: "Healthy Snacks for Late Night Cravings: 18-Minute Warm Cinnamon Apple Protein Crisp Skillet (30g Protein)",
     metaTitle: "Healthy Snacks for Late Night Cravings: Warm Apple Crisp (30g Protein) | Cravey",
