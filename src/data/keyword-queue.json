@@ -82,5 +82,16 @@
     "primaryIntent": "High protein plant-based dinner with 40g protein",
     "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-vegetarian-meals",
     "publishedAt": "2026-12-10"
+  },
+  {
+    "id": "kw-009",
+    "keyword": "high protein meal prep for muscle gain",
+    "searchVolumeUS": "1k - 10k",
+    "competition": "Medium",
+    "status": "published",
+    "targetRecipe": "25-Minute Chimichurri Flank Steak & Sweet Potato Power Bowls",
+    "primaryIntent": "Muscle-building batch prep bowls with 52g protein, 46g clean carbs, and 560 calories",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-meal-prep-for-muscle-gain",
+    "publishedAt": "2026-12-17"
   }
 ]

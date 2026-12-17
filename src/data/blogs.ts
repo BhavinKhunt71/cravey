@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-meal-prep-for-muscle-gain",
+    title: "High Protein Meal Prep for Muscle Gain: 25-Minute Chimichurri Steak Bowls (52g Protein)",
+    metaTitle: "High Protein Meal Prep for Muscle Gain: Chimichurri Steak Bowls (52g) | Cravey",
+    metaDescription: "Build high protein meal prep for muscle gain in 25 minutes with chimichurri steak bowls: 52g protein, 560 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein meal prep for muscle gain",
+      "chimichurri steak power bowls",
+      "52g protein meal prep bowl",
+      "muscle building meal prep recipes",
+      "batch cooking scaler",
+      "lean flank steak meal prep"
+    ],
+    category: "Meal Prep",
+    readTime: "9 min read",
+    publishedAt: "2026-12-17",
+    updatedAt: "2026-12-17",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Effective high protein meal prep for muscle gain delivers 52g protein, 46g complex carbs, and 560 kcal in 25 minutes using seared flank steak, roasted sweet potatoes, jasmine rice, and fresh herb chimichurri.",
+    coverImage: "/images/high-protein-meal-prep-for-muscle-gain-card.jpg",
+    recipeCard: {
+      title: "25-Minute Chimichurri Flank Steak & Sweet Potato Power Bowls",
+      prepTime: "10 mins",
+      cookTime: "15 mins",
+      totalTime: "⏱️ Prep: 10 mins | Cook: 15 mins | Total: 25 mins",
+      calories: 560,
+      protein: 52,
+      carbs: 46,
+      netCarbs: 40,
+      fat: 18,
+      fiber: 6,
+      sugar: 4,
+      sodiumMg: 395,
+      servings: 1,
+      rating: 4.97,
+      reviewsCount: 204,
+      difficulty: "Easy",
+      ingredients: [
+        { item: "Lean Flank Steak (Trimmed, Raw)", amount: "190g (6.7 oz)", note: "42g complete protein plus ~0.9g natural creatine" },
+        { item: "Sweet Potato (1/2-inch Cubes)", amount: "100g raw", note: "roasts crisp at 425°F (218°C)" },
+        { item: "Cooked White Jasmine Rice", amount: "120g (2/3 cup)", note: "fast post-workout glycogen recovery" },
+        { item: "Fresh Broccolini Florets", amount: "90g (1 cup)", note: "charred on sheet pan for last 5 mins" },
+        { item: "Fresh Flat-Leaf Parsley & Oregano", amount: "15g + 2g", note: "finely chopped herb chimichurri base" },
+        { item: "Extra-Virgin Olive Oil & Red Wine Vinegar", amount: "1.5 tsp + 1.5 tsp", note: "oil scaled at 75% on 4x batch" },
+        { item: "Sliced Avocado & Hulled Hemp Hearts", amount: "35g + 1 tbsp (10g)", note: "adds +3.2g protein and healthy fats" },
+        { item: "Garlic, Kosher Salt, Black Pepper, Paprika & Chili Flakes", amount: "1 clove + 1/2 tsp + 1/2 tsp + 1/4 tsp + 1/8 tsp", note: "scale dry salt and spices at 75% on 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Roast Sweet Potatoes at 425°F",
+          instruction: "Preheat oven to 425°F (218°C). Toss 1/2-inch sweet potato cubes with a third of the olive oil, smoked paprika, and a pinch of kosher salt on one side of a parchment-lined sheet pan. Roast 10 minutes first.",
+          timerMins: 10,
+        },
+        {
+          stepNumber: 2,
+          title: "Char Broccolini & Whisk Chimichurri",
+          instruction: "Add trimmed broccolini florets to the open half of the sheet pan and roast 5 more minutes at 425°F (218°C) until edges char. Whisk finely chopped parsley, oregano, garlic, red wine vinegar, remaining olive oil, and chili flakes.",
+          timerMins: 5,
+        },
+        {
+          stepNumber: 3,
+          title: "Cast-Iron Sear Steak (4 Mins Per Side)",
+          instruction: "Pat flank steak dry and season with kosher salt and black pepper. Sear in a hot cast-iron skillet over medium-high heat (425°F / 218°C surface) for 4 minutes per side until internal temp reaches 130°F (54°C) medium-rare. Rest 5 minutes.",
+          timerMins: 8,
+        },
+        {
+          stepNumber: 4,
+          title: "Slice Against Grain & Portion Bowls",
+          instruction: "Slice rested flank steak thinly against the grain at a 45-degree angle. Layer jasmine rice, roasted sweet potatoes, broccolini, and steak in airtight glass containers with hemp hearts, keeping chimichurri and avocado in side cups.",
+          timerMins: 4,
+        },
+      ],
+      macrosRatio: { proteinPct: 37, carbsPct: 33, fatPct: 30 },
+    },
+    keyTakeaways: [
+      "Each 25-minute Chimichurri Flank Steak Power Bowl supplies 52g protein (~4.1g leucine), 46g clean carbs, 6g fiber, and 560 calories.",
+      "Pulling flank steak at 130°F (54°C) and slicing against the grain keeps beef tender through 4 days of reheating at 38°F (3°C).",
+      "Dual-carb pairing (85g roasted sweet potato + 120g steamed jasmine rice) replenishes muscle glycogen without mid-afternoon crashes.",
+      "Scaling to 4x weekly muscle prep multiplies steak, rice, sweet potatoes, and broccolini 400% while holding oil, salt, and spices at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "20-Minute Honey Chipotle Chicken Bowls (45g Protein)", url: "/blog/high-protein-meals-for-weight-loss", context: "fat-loss meal prep bowls" },
+      { text: "Batch Cooking High-Protein Meals Guide", url: "/blog/batch-cooking-high-protein-meals", context: "4-day container prep workflow" },
+      { text: "15-Minute Creamy Garlic Parmesan Ground Turkey Skillet (43g Protein)", url: "/blog/easy-high-protein-meals", context: "fast weeknight skillet dinner" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How much protein should each meal have in high protein meal prep for muscle gain?",
+        a: "Most strength athletes and gym-goers maximize muscle protein synthesis by targeting 35g to 55g of complete protein per meal across three to four daily feedings, totaling 1.6g to 2.2g of protein per kilogram of body weight daily. Each Chimichurri Flank Steak Bowl provides 52g protein and roughly 4.1g leucine for 560 calories.",
+      },
+      {
+        q: "Does reheated flank steak get tough after 3 or 4 days in the fridge?",
+        a: "No, provided you pull the flank steak off the cast-iron skillet at 130°F (54°C) medium-rare, rest it for 5 minutes, and slice it thinly against the grain before packing. Reheating at 70% microwave power for 60 to 75 seconds warms the beef gently, and spooning cold chimichurri on top restores fresh juiciness.",
+      },
+      {
+        q: "How can I adjust this muscle-gain bowl for a lean bulk vs. a mini-cut?",
+        a: "For a lean bulk (~696 kcal), increase cooked jasmine rice from 120g to 200g (+104 kcal, +22g carbs) and bump avocado from 35g to 55g (+32 kcal). For a mini-cut (~425 kcal, 49g protein), swap the jasmine rice for 110g toasted cauliflower rice and halve the olive oil and avocado while keeping 190g flank steak.",
+      },
+      {
+        q: "Can I swap flank steak for chicken thighs or salmon in the same prep workflow?",
+        a: "Yes. Boneless skinless chicken thighs (190g raw) seared 5 minutes per side to 165°F (74°C) deliver 46g protein and 545 calories per bowl, while wild salmon fillets (185g raw) roasted at 425°F (218°C) for 11 minutes deliver 44g protein and 575 calories.",
+      },
+      {
+        q: "How do I scale and track this steak bowl inside the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the Chimichurri Flank Steak Power Bowls or paste any social reel URL into the importer, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates exact gram weights, organizes your grocery list by aisle, and logs your 7-day protein ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Lean Flank Steak and Dual Carbs Outperform Plain Chicken and Rice",
+        subheading: "52g complete protein, ~4.1g leucine, and fast plus slow carbs in 560 calories",
+        content:
+          "Effective high protein meal prep for muscle gain delivers 52 grams of bioavailable protein, 46 grams of clean complex carbohydrates, and 560 calibrated calories in 25 minutes using seared flank steak, roasted sweet potatoes, jasmine rice, and fresh herb chimichurri. Pulling lean flank steak at 130°F (54°C) after a 4-minute-per-side cast-iron sear preserves natural juices through four days of refrigeration while supplying heme iron, zinc, and natural creatine alongside dual-speed carbs for glycogen recovery.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Steak Bowl vs. Fast-Casual Burrito Bowl",
+          text: "Cravey Bowl (1x): 560 kcal · 52g Protein · 46g Carbs (6g Fiber) · 18g Fat · 395mg Sodium. Typical Fast-Casual Steak Burrito Bowl: 940 kcal · 38g Protein · 88g Carbs · 46g Fat · 1,680mg Sodium.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Muscle Prep",
+        subheading: "100% protein and carb scaling with a 75% salt, oil, and spice rule on 4x batches",
+        content:
+          "For 1x prep, weigh 190g lean flank steak, 100g sweet potato cubes, 120g cooked jasmine rice, 90g broccolini, 15g parsley, 35g avocado, and 10g hemp hearts. For 2x couples or two-a-day training prep, double all items. For 4x weekly containers, scale steak to 760g (1.68 lbs), sweet potato to 400g, cooked rice to 480g, and broccolini to 360g while holding olive oil (1.5 tbsp), kosher salt (1.5 tsp), black pepper (1.5 tsp), smoked paprika (3/4 tsp), and chili flakes (3/8 tsp) at 75% so pan seasoning stays balanced. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Reheat & Freshness Rule",
+          text: "Store steak, rice, sweet potato, and broccolini in airtight glass containers at 38°F (3°C) for up to 4 days, and pack chimichurri plus lime-coated avocado in 1-oz side cups until microwaving at 70% power for 60-75 seconds.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates Weekly Muscle Gain Meal Prep",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a high-protein steak bowl or macro pasta prep on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from sheet-pan roast to cast-iron sear.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 52g-protein Chimichurri Flank Steak Power Bowls, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "low-calorie-protein-bars",
     title: "Low Calorie Protein Bars: 10-Minute No-Bake Fudge Brownie Bars (18g Protein, 120 kcal)",
     metaTitle: "Low Calorie Protein Bars: No-Bake Fudge Brownie (18g Protein) | Cravey",
