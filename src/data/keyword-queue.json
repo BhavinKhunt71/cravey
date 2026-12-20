@@ -93,5 +93,16 @@
     "primaryIntent": "Muscle-building batch prep bowls with 52g protein, 46g clean carbs, and 560 calories",
     "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-meal-prep-for-muscle-gain",
     "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "kw-010",
+    "keyword": "high protein breakfast meal prep",
+    "searchVolumeUS": "1k - 10k",
+    "competition": "Medium",
+    "status": "published",
+    "targetRecipe": "20-Minute Crispy Turkey Sausage & Cottage Cheese Breakfast Burritos",
+    "primaryIntent": "Grab-and-go freezer-friendly breakfast burritos with 46g protein and 450 calories",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-breakfast-meal-prep",
+    "publishedAt": "2026-12-20"
   }
 ]

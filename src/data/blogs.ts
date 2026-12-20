@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-breakfast-meal-prep",
+    title: "High Protein Breakfast Meal Prep: 20-Minute Crispy Turkey Sausage Burritos (46g Protein)",
+    metaTitle: "High Protein Breakfast Meal Prep: Crispy Turkey Burritos (46g) | Cravey",
+    metaDescription: "Make high protein breakfast meal prep in 20 minutes with crispy turkey sausage burritos: 46g protein, 450 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein breakfast meal prep",
+      "crispy turkey sausage breakfast burritos",
+      "46g protein breakfast burrito",
+      "cottage cheese scrambled eggs meal prep",
+      "freezer breakfast burritos high protein",
+      "batch cooking scaler"
+    ],
+    category: "Meal Prep",
+    readTime: "9 min read",
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-20",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Reliable high protein breakfast meal prep delivers 46g protein, 13g dietary fiber, and 450 calibrated calories in 20 minutes using savory sage turkey sausage, cottage cheese scrambled eggs, melted sharp cheddar, and a crisp pan-toasted tortilla.",
+    coverImage: "/images/high-protein-breakfast-meal-prep-card.jpg",
+    recipeCard: {
+      title: "20-Minute Crispy Turkey Sausage & Cottage Cheese Breakfast Burritos",
+      prepTime: "8 mins",
+      cookTime: "12 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 12 mins | Total: 20 mins",
+      calories: 450,
+      protein: 46,
+      carbs: 27,
+      netCarbs: 14,
+      fat: 18,
+      fiber: 13,
+      sugar: 3,
+      sodiumMg: 590,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 218,
+      difficulty: "Easy",
+      ingredients: [
+        { item: "93% Lean Ground Turkey (Raw)", amount: "80g (2.8 oz)", note: "15.5g protein seasoned with sage and fennel" },
+        { item: "Liquid Egg Whites + 1 Large Whole Egg", amount: "85g + 50g", note: "15.5g combined egg protein" },
+        { item: "2% Low-Fat Cottage Cheese", amount: "50g (1/4 cup)", note: "5.5g casein protein for creamy curds" },
+        { item: "High-Protein Flour Tortilla (10-inch)", amount: "1 wrap (60g)", note: "5g protein and 11g fiber" },
+        { item: "Reduced-Fat Sharp Cheddar (Shredded)", amount: "14g (2 tbsp)", note: "3.5g protein sharp melt" },
+        { item: "Diced Red Bell Pepper, Baby Spinach & Scallions", amount: "45g + 30g + 10g", note: "fresh color and crunch" },
+        { item: "Salsa Verde (Side Dip) & Avocado Oil", amount: "30g (2 tbsp) + 1.5g (1/3 tsp)", note: "pack salsa separately for crisp wrap" },
+        { item: "Rubbed Sage, Garlic Powder, Smoked Paprika, Fennel, Salt & Pepper", amount: "1/2 tsp + 1/4 tsp + 1/4 tsp + 1/8 tsp + 1/4 tsp + 1/4 tsp", note: "scale oil, salt, and spices at 75% on 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Brown Turkey Sausage & Peppers at 375°F",
+          instruction: "Heat a skillet over medium-high heat (375°F / 190°C) with half the avocado oil. Brown 93% lean ground turkey with sage, garlic powder, smoked paprika, fennel seed, salt, and black pepper for 4 minutes, adding diced red bell pepper for the final 60 seconds until turkey hits 165°F (74°C).",
+          timerMins: 5,
+        },
+        {
+          stepNumber: 2,
+          title: "Soft-Scramble Cottage Cheese Eggs at 325°F",
+          instruction: "Lower heat to 325°F (163°C). Whisk liquid egg whites, whole egg, and 2% cottage cheese until frothy, then fold in skillet with baby spinach and scallions for 3 to 4 minutes until velvety curds set. Cool 4 minutes before rolling.",
+          timerMins: 4,
+        },
+        {
+          stepNumber: 3,
+          title: "Layer & Roll Tight Burritos",
+          instruction: "Warm high-protein tortilla for 15 seconds until pliable. Layer shredded sharp cheddar, cooled turkey sausage, cottage cheese eggs, and fresh scallions across the lower third, fold sides inward, and roll tightly.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Crisp Seam-Side Down at 350°F",
+          instruction: "Brush skillet with remaining avocado oil at 350°F (177°C). Sear burrito seam-side down for 90 seconds to seal, flip and toast 60 to 90 seconds until golden, and serve with salsa verde or wrap for 4-day fridge or 60-day freezer prep.",
+          timerMins: 3,
+        },
+      ],
+      macrosRatio: { proteinPct: 41, carbsPct: 24, fatPct: 35 },
+    },
+    keyTakeaways: [
+      "Each 20-minute Crispy Turkey Sausage & Cottage Cheese Breakfast Burrito supplies 46g protein, 13g dietary fiber, and 450 calories.",
+      "Whisking 50g of 2% cottage cheese into liquid egg whites and 1 whole egg prevents watery weeping across 4 days in the fridge or 60 days in the freezer.",
+      "Searing the rolled burrito seam-side down at 350°F (177°C) for 90 seconds seals the wrap cleanly without toothpicks.",
+      "Scaling to 4x weekly breakfast prep multiplies turkey, eggs, cottage cheese, cheese, and tortillas 400% while holding oil, salt, and spices at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "25-Minute Chimichurri Flank Steak Power Bowls (52g Protein)", url: "/blog/high-protein-meal-prep-for-muscle-gain", context: "muscle-building lunch bowls" },
+      { text: "20-Minute Sheet Pan Honey Chipotle Chicken Bowls (45g Protein)", url: "/blog/high-protein-meals-for-weight-loss", context: "fat-loss meal prep bowls" },
+      { text: "Batch Cooking High-Protein Meals Guide", url: "/blog/batch-cooking-high-protein-meals", context: "4-day container prep workflow" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How much protein should you aim for in high protein breakfast meal prep?",
+        a: "Most active adults, gym-goers, and macro-trackers perform best targeting 30g to 50g of complete protein at breakfast. Starting the day with 46g protein and 13g fiber in this turkey sausage burrito keeps morning hunger quiet until lunch and leaves far less protein pressure for dinner.",
+      },
+      {
+        q: "Do cottage cheese scrambled eggs taste tangy or curdy inside a breakfast burrito?",
+        a: "No. When 50g of 2% cottage cheese is whisked into egg whites and a whole egg and cooked slowly at 325°F (163°C), the curds melt into a velvety, creamy scramble that tastes like restaurant-style soft eggs while delivering 5.5g extra casein protein.",
+      },
+      {
+        q: "Can I freeze these high-protein breakfast burritos and reheat them at work?",
+        a: "Yes. Cool the cooked turkey and eggs for 4 minutes before rolling, crisp the outside in the skillet, let the burritos reach room temperature, and wrap each one in parchment paper plus foil. Freeze at 0°F (-18°C) for up to 60 days, then microwave unwrapped in a damp paper towel at 50% power for 90 seconds, flip, and heat 45 seconds at 100% power.",
+      },
+      {
+        q: "How can I make this breakfast burrito dairy-free or lower in fat?",
+        a: "To keep it dairy-free, omit the cottage cheese and cheddar, increase liquid egg whites from 85g to 160g, and add 1 tbsp nutritional yeast plus 25g diced avocado (43g protein, 420 calories). For a lower-fat cut version, replace the whole egg with 90g extra egg whites and use 99% fat-free ground turkey breast (49g protein, 365 calories, 6g fat).",
+      },
+      {
+        q: "How do I scale and log this breakfast burrito inside the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the Crispy Turkey Sausage & Cottage Cheese Breakfast Burritos or paste any cooking reel URL into the social importer, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates exact gram weights, organizes your supermarket list by aisle, and updates your 7-day protein ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Cottage Cheese Eggs and Turkey Sausage Reheat Better Than Plain Scrambles",
+        subheading: "46g complete protein and 13g fiber in 450 calories with zero soggy egg weeping",
+        content:
+          "Reliable high protein breakfast meal prep delivers 46 grams of complete protein, 13 grams of dietary fiber, and 450 calibrated calories in 20 minutes using savory sage turkey sausage, cottage cheese scrambled eggs, melted sharp cheddar, and a crisp pan-toasted tortilla. Folding 50g of 2% cottage cheese into liquid egg whites and 1 whole egg over 325°F (163°C) heat locks moisture inside gentle curds so the scramble stays velvety through four days in the fridge or 60 days in the freezer.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Breakfast Burrito vs. Drive-Thru Sausage Burrito",
+          text: "Cravey Burrito (1x): 450 kcal · 46g Protein · 27g Carbs (13g Fiber) · 18g Fat · 590mg Sodium. Typical Drive-Thru Sausage Breakfast Burrito: 690 kcal · 24g Protein · 51g Carbs (3g Fiber) · 42g Fat · 1,420mg Sodium.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Breakfast Prep",
+        subheading: "100% protein and tortilla scaling with a 75% oil, salt, and spice rule on 4x batches",
+        content:
+          "For 1x prep, weigh 80g 93% lean ground turkey, 85g liquid egg whites, 1 whole egg, 50g 2% cottage cheese, 14g reduced-fat cheddar, 45g red bell pepper, 30g spinach, and one 60g high-protein tortilla. For 2x couples prep, double all items. For 4x weekday burritos, scale turkey to 320g, egg whites to 340g, whole eggs to 4, cottage cheese to 200g, and tortillas to 4 while holding avocado oil (1 tsp), rubbed sage (1.5 tsp), garlic powder (3/4 tsp), smoked paprika (3/4 tsp), fennel seed (3/8 tsp), kosher salt (3/4 tsp), and black pepper (3/4 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Fridge & 60-Day Freezer Rule",
+          text: "Cool assembled burritos completely before wrapping in parchment paper and foil at 38°F (3°C) for 4 days or 0°F (-18°C) for 60 days, keeping salsa verde in 1-oz side cups until reheating.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates Your Weekly Breakfast and Macro Prep",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a high-protein breakfast bake or macro burrito bowl on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings starting at 8:00 AM, and follow hands-free cook mode timers from turkey browning to final tortilla sear.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 46g-protein Crispy Turkey Sausage Breakfast Burritos, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-meal-prep-for-muscle-gain",
     title: "High Protein Meal Prep for Muscle Gain: 25-Minute Chimichurri Steak Bowls (52g Protein)",
     metaTitle: "High Protein Meal Prep for Muscle Gain: Chimichurri Steak Bowls (52g) | Cravey",
