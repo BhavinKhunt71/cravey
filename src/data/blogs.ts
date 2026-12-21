@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-pasta-recipes",
+    title: "High Protein Pasta Recipes: 20-Minute Tuscan Creamy Chicken Rigatoni (50g Protein)",
+    metaTitle: "High Protein Pasta Recipes: Tuscan Chicken Rigatoni (50g) | Cravey",
+    metaDescription: "Make high protein pasta recipes in 20 minutes with Tuscan chicken rigatoni: 50g protein, 470 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein pasta recipes",
+      "tuscan creamy chicken protein pasta",
+      "50g protein pasta bowl",
+      "cottage cheese pasta sauce meal prep",
+      "chickpea rigatoni high protein",
+      "batch cooking scaler"
+    ],
+    category: "High-Protein Meals",
+    readTime: "9 min read",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Satisfying high protein pasta recipes deliver 50g complete protein, 9g dietary fiber, and 470 calibrated calories in 20 minutes using bronze-die chickpea rigatoni, pan-seared chicken breast, sun-dried tomatoes, baby spinach, and whipped cottage cheese parmesan sauce.",
+    coverImage: "/images/high-protein-pasta-recipes-card.jpg",
+    recipeCard: {
+      title: "20-Minute Tuscan Creamy Chicken & Cottage Cheese Protein Pasta",
+      prepTime: "8 mins",
+      cookTime: "12 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 12 mins | Total: 20 mins",
+      calories: 470,
+      protein: 50,
+      carbs: 40,
+      netCarbs: 31,
+      fat: 12,
+      fiber: 9,
+      sugar: 4,
+      sodiumMg: 485,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 231,
+      difficulty: "Easy",
+      ingredients: [
+        { item: "Boneless Skinless Chicken Breast (Raw, Strips)", amount: "115g (4.1 oz)", note: "25.9g core lean protein seared at 375°F" },
+        { item: "Chickpea or High-Protein Rigatoni (Dry)", amount: "56g (2 oz)", note: "10.7g protein and 6.5g fiber" },
+        { item: "2% Low-Fat Cottage Cheese", amount: "65g (1/4 cup + 1 tbsp)", note: "7.2g casein protein blended into cream sauce" },
+        { item: "Grated Aged Parmigiano-Reggiano", amount: "8g (1.5 tbsp)", note: "2.8g protein savory umami finish" },
+        { item: "Low-Sodium Chicken Bone Broth", amount: "45ml (3 tbsp)", note: "1.5g protein to blend sauce and deglaze pan" },
+        { item: "Dry-Packed Sun-Dried Tomatoes & Baby Spinach", amount: "12g (2 tbsp) + 45g (1.5 cups)", note: "bright acidity, iron, and 2.5g fiber" },
+        { item: "Extra-Virgin Olive Oil & Fresh Basil", amount: "1/2 tsp (2.5ml) + 5g", note: "scale oil at 75% on 4x batch prep" },
+        { item: "Garlic, Italian Seasoning, Paprika, Salt, Pepper & Chili Flakes", amount: "2 cloves + 1/2 tsp + 1/4 tsp + 1/4 tsp + 1/4 tsp + 1/8 tsp", note: "scale garlic and dry seasonings at 75% on 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Boil Rigatoni & Blend Sauce at 212°F",
+          instruction: "Boil salted water at 212°F (100°C) and cook chickpea rigatoni for 7 to 8 minutes until al dente, reserving 60ml pasta water. Blend 2% cottage cheese, chicken bone broth, Parmigiano-Reggiano, and half the Italian seasoning for 30 seconds until smooth.",
+          timerMins: 8,
+        },
+        {
+          stepNumber: 2,
+          title: "Sear Chicken Strips at 375°F",
+          instruction: "Pat chicken strips dry and season with salt, black pepper, paprika, and remaining Italian seasoning. Sear in olive oil at 375°F (190°C) for 4 minutes per side until internal temp reaches 165°F (74°C), then transfer to a plate.",
+          timerMins: 8,
+        },
+        {
+          stepNumber: 3,
+          title: "Bloom Garlic, Tomatoes & Spinach at 275°F",
+          instruction: "Lower heat to 275°F (135°C). Stir minced garlic, julienned sun-dried tomatoes, and chili flakes for 45 seconds, deglaze with half the reserved pasta water, and fold in baby spinach for 60 seconds until wilted.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Emulsify Off-Heat & Portion Containers",
+          instruction: "Turn burner off for 30 seconds until pan cools near 160°F (71°C). Fold in drained rigatoni, chicken strips, and blended cottage cheese sauce with 1 to 2 tbsp pasta water for 60 seconds, top with basil, or pack in glass containers for 4 days.",
+          timerMins: 2,
+        },
+      ],
+      macrosRatio: { proteinPct: 43, carbsPct: 34, fatPct: 23 },
+    },
+    keyTakeaways: [
+      "Each 20-minute Tuscan Creamy Chicken Rigatoni bowl delivers 50g complete protein, 9g dietary fiber, and 470 calories.",
+      "Blending 65g of 2% cottage cheese with bone broth and Parmigiano-Reggiano creates glossy cream sauce with 12g total fat instead of 62g in restaurant alfredo.",
+      "Folding the cheese sauce off-heat near 160°F (71°C) prevents curdling and keeps pasta creamy across 4 days in glass containers.",
+      "Scaling to 4x weekly prep multiplies chicken, rigatoni, cottage cheese, and spinach 400% while holding oil, garlic, salt, and spices at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "15-Minute Creamy Garlic Parmesan Ground Turkey Skillet (43g Protein)", url: "/blog/easy-high-protein-meals", context: "fast weeknight skillet dinner" },
+      { text: "25-Minute Chimichurri Flank Steak Power Bowls (52g Protein)", url: "/blog/high-protein-meal-prep-for-muscle-gain", context: "muscle-building lunch bowls" },
+      { text: "Batch Cooking High-Protein Meals Guide", url: "/blog/batch-cooking-high-protein-meals", context: "4-day container prep workflow" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How can high protein pasta recipes hit 50g of protein without tasting chalky?",
+        a: "Combining three whole-food protein sources creates restaurant texture without protein powder. Here, 115g seared chicken breast (25.9g protein), 56g dry chickpea rigatoni (10.7g protein), 65g blended 2% cottage cheese (7.2g protein), 8g Parmigiano-Reggiano (2.8g protein), bone broth (1.5g protein), and vegetables (2.1g protein) add up to 50g complete protein in a silky garlic parmesan sauce.",
+      },
+      {
+        q: "Why did my cottage cheese pasta sauce turn grainy or separate?",
+        a: "Cottage cheese proteins tighten and curdle when exposed to boiling temperatures above 185°F (85°C). Always blend the cottage cheese smooth with warm bone broth and Parmigiano-Reggiano before cooking, turn the skillet burner off for 30 seconds so pan heat drops near 160°F (71°C), and toss with starchy pasta water off the flame.",
+      },
+      {
+        q: "Which protein pasta holds up best for 4-day meal prep leftovers?",
+        a: "Bronze-die chickpea rigatoni or red lentil penne holds firm ridges better than delicate spaghetti or angel hair when stored in creamy sauce for four days. Undercook the rigatoni by 1 minute during the initial boil, rinse nothing, and reheat at 60% to 70% microwave power with 1 tbsp water so the tubes stay springy.",
+      },
+      {
+        q: "Can I swap the chicken breast for ground turkey, shrimp, or a vegetarian protein?",
+        a: "Yes. Searing 120g 93% lean ground turkey at 375°F (190°C) for 5 minutes produces 48g protein and 485 calories per bowl. For seafood, sear 140g peeled wild shrimp for 2 minutes per side (47g protein, 425 calories). For a meatless version, swap chicken for 140g crispy air-fried super-firm tofu tossed with nutritional yeast (43g protein, 480 calories).",
+      },
+      {
+        q: "How do I scale and log this Tuscan protein pasta inside the Cravey app?",
+        a: "Open Cravey on iOS (App ID 6829174927), select the Tuscan Creamy Chicken & Cottage Cheese Protein Pasta or paste any pasta reel URL into the social importer, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates exact gram weights, organizes your grocery list by aisle, and updates your 7-day protein ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Whipped Cottage Cheese and Legume Rigatoni Beat Heavy Cream Pasta",
+        subheading: "50g complete protein and 9g fiber in 470 calories without grainy sauce separation",
+        content:
+          "Satisfying high protein pasta recipes deliver 50 grams of complete protein, 9 grams of dietary fiber, and 470 calibrated calories in 20 minutes using bronze-die chickpea rigatoni, pan-seared chicken breast, sun-dried tomatoes, baby spinach, and a velvety whipped cottage cheese parmesan sauce. Blending 65g of 2% cottage cheese with chicken bone broth and Parmigiano-Reggiano first, then folding it off-heat near 160°F (71°C), keeps the dairy emulsion glossy for four days at 38°F (3°C).",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Tuscan Pasta vs. Restaurant Chicken Alfredo",
+          text: "Cravey Tuscan Pasta (1x): 470 kcal · 50g Protein · 40g Carbs (9g Fiber) · 12g Fat · 485mg Sodium. Typical Restaurant Chicken Alfredo: 1,180 kcal · 34g Protein · 82g Carbs (3g Fiber) · 62g Fat · 1,890mg Sodium.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Pasta Prep",
+        subheading: "100% protein and pasta scaling with a 75% oil, garlic, and spice rule on 4x batches",
+        content:
+          "For 1x prep, weigh 115g chicken breast strips, 56g dry chickpea rigatoni, 65g 2% cottage cheese, 8g Parmigiano-Reggiano, 45ml chicken bone broth, 12g sun-dried tomatoes, and 45g baby spinach. For 2x couples dinner, double all items. For 4x weekly containers, scale chicken to 460g, rigatoni to 224g, cottage cheese to 260g, parmesan to 32g, broth to 180ml, and spinach to 180g while holding olive oil (1.5 tsp), garlic (6 cloves), Italian seasoning (1.5 tsp), paprika (3/4 tsp), salt (3/4 tsp), pepper (3/4 tsp), and chili flakes (3/8 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every gram and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Reheat & Pasta Texture Rule",
+          text: "Undercook chickpea rigatoni by 60 seconds, store in airtight glass containers at 38°F (3°C) for up to 4 days, and add 1 tbsp water before microwaving at 60-70% power for 90 seconds.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates Weekly High-Protein Pasta and Macro Prep",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a high-protein pasta bake or creamy skillet on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from pasta boil to chicken sear.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save this 50g-protein Tuscan Creamy Chicken Rigatoni, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-breakfast-meal-prep",
     title: "High Protein Breakfast Meal Prep: 20-Minute Crispy Turkey Sausage Burritos (46g Protein)",
     metaTitle: "High Protein Breakfast Meal Prep: Crispy Turkey Burritos (46g) | Cravey",

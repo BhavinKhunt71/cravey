@@ -104,5 +104,16 @@
     "primaryIntent": "Grab-and-go freezer-friendly breakfast burritos with 46g protein and 450 calories",
     "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-breakfast-meal-prep",
     "publishedAt": "2026-12-20"
+  },
+  {
+    "id": "kw-011",
+    "keyword": "high protein pasta recipes",
+    "searchVolumeUS": "10k - 100k",
+    "competition": "Medium",
+    "status": "published",
+    "targetRecipe": "20-Minute Tuscan Creamy Chicken & Cottage Cheese Protein Pasta",
+    "primaryIntent": "High-protein creamy pasta meal prep with 50g protein, 470 calories, and 1x-4x scaling",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-pasta-recipes",
+    "publishedAt": "2026-12-21"
   }
 ]
