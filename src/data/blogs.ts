@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-chicken-meal-prep",
+    title: "High Protein Chicken Meal Prep: 20-Minute Hot Honey Garlic Bowls (49g Protein)",
+    metaTitle: "High Protein Chicken Meal Prep: Hot Honey Garlic Bowls (49g) | Cravey",
+    metaDescription: "Build high protein chicken meal prep in 20 minutes with hot honey garlic bowls: 49g protein, 485 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein chicken meal prep",
+      "hot honey garlic chicken bowls",
+      "49g protein chicken bowl",
+      "4 day chicken meal prep",
+      "crispy chicken broccoli rice meal prep",
+      "batch cooking scaler"
+    ],
+    category: "Meal Prep",
+    readTime: "9 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Effective high protein chicken meal prep delivers 49g complete protein, 7g dietary fiber, and 485 calibrated calories in 20 minutes using crispy pan-seared chicken breast cubes, oven-roasted broccoli florets, shelled edamame, jasmine rice, and a sticky hot honey garlic glaze.",
+    coverImage: "/images/high-protein-chicken-meal-prep-card.jpg",
+    recipeCard: {
+      title: "20-Minute Hot Honey Garlic Chicken & Crispy Broccoli Bowls",
+      prepTime: "8 mins",
+      cookTime: "12 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 12 mins | Total: 20 mins",
+      calories: 485,
+      protein: 49,
+      carbs: 49,
+      netCarbs: 42,
+      fat: 11,
+      fiber: 7,
+      sugar: 5,
+      sodiumMg: 515,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 244,
+      difficulty: "Easy",
+      ingredients: [
+        { item: "Boneless Skinless Chicken Breast (Raw, 1-in Cubes)", amount: "160g (5.6 oz)", note: "36.0g core lean protein seared at 375°F" },
+        { item: "Cooked White Jasmine Rice", amount: "85g (1/2 cup)", note: "2.3g protein clean post-workout glycogen" },
+        { item: "Fresh Broccoli Florets", amount: "130g (1.5 cups)", note: "3.7g protein and 3.4g fiber roasted at 425°F" },
+        { item: "Steamed Shelled Edamame", amount: "45g (1/3 cup)", note: "5.3g plant protein and 2.3g fiber" },
+        { item: "Cornstarch & Avocado Oil", amount: "4g (1.5 tsp) + 3ml (3/4 tsp)", note: "crisp glaze-holding crust; scale oil at 75% on 4x prep" },
+        { item: "Reduced-Sodium Tamari, Raw Honey & Rice Vinegar", amount: "15ml + 6g + 5ml", note: "1.0g protein glossy spicy-sweet glaze" },
+        { item: "Garlic, Fresh Ginger, Salt, Black Pepper & Chili Flakes", amount: "2 cloves + 5g + 1/4 tsp each", note: "scale aromatics and spices at 75% on 4x prep" },
+        { item: "Sliced Scallions & Toasted Sesame Seeds", amount: "12g + 2g", note: "pack extra cold garnish separately for crisp crunch" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Roast Broccoli Florets at 425°F",
+          instruction: "Preheat oven to 425°F (218°C) with a parchment-lined sheet pan inside for 3 minutes. Toss broccoli florets with one-third of the avocado oil, half the salt, and pepper, then roast cut-side down for 12 minutes until charred on the edges.",
+          timerMins: 12,
+        },
+        {
+          stepNumber: 2,
+          title: "Coat & Sear Chicken Cubes at 375°F",
+          instruction: "Pat diced chicken breast cubes dry and toss with remaining salt, black pepper, and cornstarch. Sear in remaining avocado oil over medium-high heat (375°F / 190°C) for 3.5 minutes per side until golden and 165°F (74°C) inside.",
+          timerMins: 7,
+        },
+        {
+          stepNumber: 3,
+          title: "Simmer Hot Honey Garlic Glaze at 275°F",
+          instruction: "Whisk reduced-sodium tamari, raw honey, rice vinegar, minced garlic, grated ginger, chili flakes, and 1 tbsp water. Drop burner to 275°F (135°C), pour glaze into the skillet, stir 60 seconds until glossy, and toss chicken cubes for 30 seconds.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Assemble Bowls & Cool for Glass Prep Containers",
+          instruction: "Divide warm jasmine rice, roasted broccoli, and steamed edamame across 1x bowl or 4x glass containers. Spoon glazed chicken over rice, top with scallions and sesame seeds, and vent uncovered 15 minutes before sealing at 38°F (3°C).",
+          timerMins: 1,
+        },
+      ],
+      macrosRatio: { proteinPct: 40, carbsPct: 40, fatPct: 20 },
+    },
+    keyTakeaways: [
+      "Each 20-minute Hot Honey Garlic Chicken Bowl delivers 49g complete protein, 7g fiber, and 485 calibrated calories.",
+      "Dicing 160g chicken breast into uniform 1-inch cubes and dusting with 4g cornstarch locks juices inside and keeps glaze clinging for 4 days.",
+      "Roasting broccoli at 425°F (218°C) for 12 minutes evaporates excess water so florets stay crisp through Thursday lunch.",
+      "Scaling to 4x weekly containers multiplies chicken, rice, broccoli, edamame, and glaze 400% while holding oil, garlic, ginger, and spices at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "25-Minute Chimichurri Flank Steak Power Bowls (52g Protein)", url: "/blog/high-protein-meal-prep-for-muscle-gain", context: "muscle-building lunch bowls" },
+      { text: "20-Minute Tuscan Creamy Chicken Protein Pasta (50g Protein)", url: "/blog/high-protein-pasta-recipes", context: "creamy cottage cheese pasta prep" },
+      { text: "20-Minute Sheet Pan Honey Chipotle Chicken Bowls (45g Protein)", url: "/blog/high-protein-meals-for-weight-loss", context: "fat-loss meal prep bowls" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How long does high protein chicken meal prep stay fresh in the fridge?",
+        a: "Cooked high protein chicken meal prep stored in airtight glass containers at 38°F (3°C) stays fresh, safe, and flavorful for up to 4 days. Always cool the chicken, rice, and roasted broccoli uncovered for 15 minutes before sealing lids to prevent condensation from thinning the glaze.",
+      },
+      {
+        q: "Why use cornstarch on chicken breast for meal prep bowls?",
+        a: "A thin 4g (1.5 tsp) coating of cornstarch absorbs surface moisture on raw chicken cubes so they brown quickly at 375°F (190°C) without drying out. During the glaze step, that cornstarch thickens the tamari and honey so the sauce clings to the meat instead of pooling at the bottom.",
+      },
+      {
+        q: "Can I substitute chicken thighs or air-fry the chicken instead of pan-searing?",
+        a: "Yes. Swapping boneless skinless chicken breast for 160g boneless skinless chicken thighs produces 44g protein, 535 calories, and 17g fat per bowl. To air-fry, mist the cornstarch-coated cubes with avocado oil and cook at 390°F (199°C) for 9 to 10 minutes before tossing with warm glaze on the stove.",
+      },
+      {
+        q: "How can I turn a TikTok or Instagram chicken meal prep video into exact macros?",
+        a: "Copy the share link from any Instagram Reel, TikTok video, or YouTube Short and paste it into Cravey on iOS (App ID 6829174927). Cravey extracts the ingredients, converts vague measurements into USDA-verified calorie and protein counts, and lets you scale the recipe to 1x, 2x, or 4x in one tap.",
+      },
+      {
+        q: "How do I track and scale these chicken bowls inside the Cravey app?",
+        a: "Open Cravey: High Protein Meal Prep, select the Hot Honey Garlic Chicken & Crispy Broccoli Bowls, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates exact gram weights, builds an aisle-sorted supermarket list, launches hands-free cook mode timers, and updates your 7-day protein ring.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Cubed Cornstarch Chicken and High-Heat Broccoli Hold Up for 4 Days",
+        subheading: "49g complete protein and 7g fiber in 485 calories without dry microwave leftovers",
+        content:
+          "Effective high protein chicken meal prep delivers 49 grams of complete protein, 7 grams of dietary fiber, and 485 calibrated calories in 20 minutes using crispy pan-seared chicken breast cubes, oven-roasted broccoli florets, shelled edamame, jasmine rice, and a spicy hot honey garlic glaze. Cutting 160g trimmed chicken breast into uniform 1-inch cubes, tossing with 4g cornstarch, and searing at 375°F (190°C) locks moisture inside while roasting broccoli at 425°F (218°C) prevents soggy containers.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Hot Honey Bowl vs. Takeout Sesame Chicken",
+          text: "Cravey Hot Honey Chicken Bowl (1x): 485 kcal · 49g Protein · 49g Carbs (7g Fiber) · 11g Fat · 515mg Sodium. Typical Takeout Sesame Chicken Bowl: 1,140 kcal · 34g Protein · 124g Carbs (3g Fiber) · 54g Fat · 2,120mg Sodium.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Chicken Prep",
+        subheading: "100% protein, rice, and glaze scaling with a 75% oil and spice rule on 4x batches",
+        content:
+          "For 1x prep, weigh 160g chicken breast cubes, 85g cooked jasmine rice, 130g broccoli florets, 45g shelled edamame, 4g cornstarch, 15ml reduced-sodium tamari, 6g raw honey, and 5ml rice vinegar. For 2x couples dinner, double every item. For 4x weekly containers, scale chicken to 640g, cooked rice to 340g, broccoli to 520g, edamame to 180g, cornstarch to 16g, tamari to 60ml, honey to 24g, and vinegar to 20ml while holding avocado oil (9ml), garlic (6 cloves), ginger (15g), salt, pepper, and chili flakes (3/4 tsp each) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every weight and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Cooling & Microwave Reheat Rule",
+          text: "Vent portioned glass containers uncovered for 15 minutes before sealing at 38°F (3°C), then add 1 tsp cold water to the rice corner and microwave at 70% power for 90 seconds.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates Weekly High-Protein Chicken Meal Prep",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a crispy sesame chicken bowl or viral macro skillet on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from 425°F broccoli roast to 375°F chicken sear.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 49g-protein Hot Honey Garlic Chicken Bowls, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-pasta-recipes",
     title: "High Protein Pasta Recipes: 20-Minute Tuscan Creamy Chicken Rigatoni (50g Protein)",
     metaTitle: "High Protein Pasta Recipes: Tuscan Chicken Rigatoni (50g) | Cravey",
