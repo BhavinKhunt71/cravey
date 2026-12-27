@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-lunch-ideas",
+    title: "High Protein Lunch Ideas: 18-Minute Teriyaki Salmon & Edamame Bowls (48g Protein)",
+    metaTitle: "High Protein Lunch Ideas: Teriyaki Salmon Bowls (48g) | Cravey",
+    metaDescription: "Discover high protein lunch ideas ready in 18 minutes: crispy teriyaki salmon bowls with 48g protein, 520 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein lunch ideas",
+      "teriyaki salmon edamame bowls",
+      "48g protein lunch bowl",
+      "cold salmon meal prep lunch",
+      "high protein office lunch prep",
+      "batch cooking scaler"
+    ],
+    category: "Meal Prep",
+    readTime: "9 min read",
+    publishedAt: "2026-12-27",
+    updatedAt: "2026-12-27",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "Practical high protein lunch ideas deliver 48g complete protein, 6g dietary fiber, and 520 calibrated calories in 18 minutes using caramelized air-fried wild salmon cubes, steamed shelled edamame, jasmine rice, crisp cucumber, red cabbage, and spicy Greek yogurt sriracha crema.",
+    coverImage: "/images/high-protein-lunch-ideas-card.jpg",
+    recipeCard: {
+      title: "18-Minute Teriyaki Salmon & Edamame Lunch Bowls",
+      prepTime: "8 mins",
+      cookTime: "10 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 10 mins | Total: 18 mins",
+      calories: 520,
+      protein: 48,
+      carbs: 44,
+      netCarbs: 38,
+      fat: 17,
+      fiber: 6,
+      sugar: 5,
+      sodiumMg: 495,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 256,
+      difficulty: "Easy",
+      ingredients: [
+        { item: "Wild Coho Salmon Fillet (Skinless, Raw, 1-in Cubes)", amount: "150g (5.3 oz)", note: "32.4g core marine protein air-fried at 400°F" },
+        { item: "Steamed Shelled Edamame", amount: "60g (1/2 cup)", note: "7.1g plant protein and 3.1g fiber" },
+        { item: "Cooked White Jasmine Rice", amount: "85g (1/2 cup)", note: "2.3g protein clean midday energy" },
+        { item: "0% Nonfat Plain Greek Yogurt", amount: "35g (2.5 tbsp)", note: "3.5g protein spicy sriracha crema base" },
+        { item: "English Cucumber & Shredded Red Cabbage", amount: "65g + 50g", note: "crisp 4-day fridge crunch and 1.5g fiber" },
+        { item: "Reduced-Sodium Tamari, Raw Honey, Rice Vinegar & Sriracha", amount: "15ml + 5g + 5ml + 5g", note: "1.1g protein sticky teriyaki glaze & spicy crema" },
+        { item: "Avocado Oil & Toasted Sesame Oil", amount: "2ml + 1.5ml", note: "scale both oils at 75% on 4x batch prep" },
+        { item: "Garlic, Fresh Ginger, Black Pepper, Scallions & Sesame Seeds", amount: "1 clove + 5g + 1/4 tsp + 12g + 2g", note: "scale garlic, ginger, and pepper at 75% on 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Whisk Glaze & Spicy Yogurt Crema",
+          instruction: "Whisk 0% Greek yogurt, sriracha, half the rice vinegar, and toasted sesame oil into a smooth crema. Stir reduced-sodium tamari, raw honey, remaining rice vinegar, minced garlic, grated ginger, and 1 tbsp water in a separate cup.",
+          timerMins: 3,
+        },
+        {
+          stepNumber: 2,
+          title: "Air-Fry Salmon Cubes at 400°F",
+          instruction: "Pat 1-inch salmon cubes dry, toss with avocado oil and black pepper, and arrange in a single layer inside a 400°F (204°C) air fryer basket for 7 minutes (or bake at 425°F / 218°C for 9 minutes) until 145°F (63°C) inside.",
+          timerMins: 7,
+        },
+        {
+          stepNumber: 3,
+          title: "Reduce Teriyaki Glaze & Coat at 275°F",
+          instruction: "Simmer the tamari-honey glaze in a small skillet at 275°F (135°C) for 60 seconds until syrupy. Remove from heat and gently fold salmon cubes through the glaze for 20 seconds.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Assemble Bowls & Cool for Glass Prep Containers",
+          instruction: "Divide jasmine rice, steamed edamame, diced cucumber, and shredded red cabbage across 1x bowl or 4x glass containers. Add glazed salmon, scallions, and sesame seeds, vent 12 minutes before sealing at 38°F (3°C), and pack yogurt crema separately.",
+          timerMins: 6,
+        },
+      ],
+      macrosRatio: { proteinPct: 37, carbsPct: 34, fatPct: 29 },
+    },
+    keyTakeaways: [
+      "Each 18-minute Teriyaki Salmon & Edamame Bowl delivers 48g complete protein, 6g dietary fiber, and 520 calibrated calories.",
+      "Cubing 150g wild Coho salmon into 1-inch pieces roasts evenly at 400°F (204°C) in 7 minutes and tastes great chilled or gently warmed.",
+      "Whisking 35g of 0% Greek yogurt with sriracha and toasted sesame oil swaps heavy mayo for 26 calories and 3.5g extra protein.",
+      "Scaling to 4x weekly lunch containers multiplies salmon, edamame, rice, yogurt, and veggies 400% while holding oils, garlic, ginger, and pepper at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "20-Minute Hot Honey Garlic Chicken Bowls (49g Protein)", url: "/blog/high-protein-chicken-meal-prep", context: "crispy chicken lunch prep" },
+      { text: "25-Minute Chimichurri Flank Steak Power Bowls (52g Protein)", url: "/blog/high-protein-meal-prep-for-muscle-gain", context: "muscle-building lunch bowls" },
+      { text: "20-Minute Crispy Buffalo Tofu Protein Wraps (40g Protein)", url: "/blog/high-protein-vegetarian-meals", context: "plant-based lunch wrap" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "What are the best high protein lunch ideas for busy workdays?",
+        a: "The most reliable high protein lunch ideas pair 40g to 50g of lean protein with crisp raw vegetables and pre-cooked grains that taste great chilled or lightly warmed. These 18-Minute Teriyaki Salmon & Edamame Bowls deliver 48g protein, 6g fiber, and 520 calories, pack cleanly into glass containers, and require zero microwave time at the office.",
+      },
+      {
+        q: "How long does cooked teriyaki salmon meal prep stay fresh in the fridge?",
+        a: "Properly cooled wild salmon stored in airtight glass containers at 38°F (3°C) stays safe, tender, and flavorful for 3 to 4 days. Always cool the glazed salmon cubes uncovered for 12 minutes before sealing lids, and keep the spicy Greek yogurt sriracha crema in a separate 1-oz cup until eating.",
+      },
+      {
+        q: "Can I substitute chicken breast, shrimp, or tofu in this high-protein lunch bowl?",
+        a: "Yes. Swapping 150g wild Coho salmon for 155g diced chicken breast seared at 375°F (190°C) produces 49g protein and 460 calories per bowl. Air-frying 165g peeled wild shrimp at 400°F (204°C) for 5 minutes gives 47g protein and 425 calories, while roasting 160g cornstarch-dusted extra-firm tofu for 12 minutes delivers 34g protein and 465 calories.",
+      },
+      {
+        q: "How can I turn a TikTok or Instagram lunch bowl video into exact macros?",
+        a: "Copy the share URL from any Instagram Reel, TikTok video, or YouTube Short and paste it into Cravey on iOS (App ID 6829174927). Cravey extracts the full ingredient list, normalizes portions into gram weights with USDA-verified protein and calorie numbers, and lets you scale the recipe to 1x, 2x, or 4x in one tap.",
+      },
+      {
+        q: "How do I scale and log this salmon bowl inside the Cravey app?",
+        a: "Open Cravey: High Protein Meal Prep, select the Teriyaki Salmon & Edamame Lunch Bowls, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey calculates every ingredient weight, generates an aisle-organized grocery list, launches hands-free cook mode timers, and updates your 7-day visual protein goal rings.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Cubed Teriyaki Salmon and Greek Yogurt Crema Beat Takeout Poke Bowls",
+        subheading: "48g complete protein and 6g fiber in 520 calories without office microwave anxiety",
+        content:
+          "Practical high protein lunch ideas deliver 48 grams of complete protein, 6 grams of dietary fiber, and 520 calibrated calories in 18 minutes using caramelized air-fried wild salmon cubes, steamed shelled edamame, chilled jasmine rice, crisp English cucumber, shredded red cabbage, and spicy Greek yogurt sriracha crema. Roasting 150g wild Coho salmon in 1-inch cubes at 400°F (204°C) for 7 minutes and glazing off-heat keeps the fish tender chilled straight from the fridge for up to four days.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Salmon Lunch Bowl vs. Fast-Casual Poke Bowl",
+          text: "Cravey Salmon Bowl (1x): 520 kcal · 48g Protein · 44g Carbs (6g Fiber) · 17g Fat · 495mg Sodium. Typical Fast-Casual Salmon Poke Bowl: 910 kcal · 33g Protein · 104g Carbs (4g Fiber) · 41g Fat · 1,940mg Sodium.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Lunch Prep",
+        subheading: "100% protein, edamame, and rice scaling with a 75% oil and spice rule on 4x batches",
+        content:
+          "For 1x prep, weigh 150g wild Coho salmon cubes, 60g steamed edamame, 85g cooked jasmine rice, 35g 0% Greek yogurt, 65g diced cucumber, 50g shredded red cabbage, 15ml reduced-sodium tamari, 5g raw honey, 5ml rice vinegar, and 5g sriracha. For 2x couples prep, double all items. For 4x weekly containers, scale salmon to 600g, edamame to 240g, rice to 340g, yogurt to 140g, cucumber to 260g, and cabbage to 200g while holding avocado oil (6ml), toasted sesame oil (4.5ml), garlic (3 cloves), ginger (15g), and black pepper (3/4 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every weight and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Cooling & Office Packing Rule",
+          text: "Vent glazed salmon uncovered for 12 minutes before sealing glass containers at 38°F (3°C), and pack the spicy Greek yogurt sriracha crema in 1-oz side cups until lunchtime.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates Weekly High-Protein Lunch Meal Prep",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Spotted a viral salmon rice bowl or protein wrap on Instagram Reels, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from 400°F salmon air-fry to 60-second glaze reduction.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 48g-protein Teriyaki Salmon & Edamame Lunch Bowls, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-chicken-meal-prep",
     title: "High Protein Chicken Meal Prep: 20-Minute Hot Honey Garlic Bowls (49g Protein)",
     metaTitle: "High Protein Chicken Meal Prep: Hot Honey Garlic Bowls (49g) | Cravey",

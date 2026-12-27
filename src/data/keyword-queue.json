@@ -126,5 +126,16 @@
     "primaryIntent": "High-protein chicken meal prep bowls with 49g protein, 485 calories, and 1x-4x scaling",
     "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-chicken-meal-prep",
     "publishedAt": "2026-12-24"
+  },
+  {
+    "id": "kw-013",
+    "keyword": "high protein lunch ideas",
+    "searchVolumeUS": "10k - 100k",
+    "competition": "Medium",
+    "status": "published",
+    "targetRecipe": "18-Minute Teriyaki Salmon & Edamame Lunch Bowls",
+    "primaryIntent": "Portable high-protein office and gym lunch bowls with 48g protein, 520 calories, and 1x-4x batch scaling",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-lunch-ideas",
+    "publishedAt": "2026-12-27"
   }
 ]
