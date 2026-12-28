@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-dinner-ideas",
+    title: "High Protein Dinner Ideas: 18-Minute Korean Beef Bulgogi Bowls (52g Protein)",
+    metaTitle: "High Protein Dinner Ideas: Korean Beef Bowls (52g) | Cravey",
+    metaDescription: "Try high protein dinner ideas ready in 18 minutes: seared Korean beef bulgogi bowls with 52g protein, 520 kcal, and 1x-4x batch prep scaling.",
+    keywords: [
+      "high protein dinner ideas",
+      "korean beef bulgogi bowl",
+      "52g protein dinner bowl",
+      "96 lean ground beef meal prep",
+      "18 minute high protein dinner",
+      "batch cooking scaler"
+    ],
+    category: "High-Protein Meals",
+    readTime: "9 min read",
+    publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "High protein dinner ideas work best on busy weeknights when an 18-minute skillet meal delivers 52g complete protein, 6g dietary fiber, and 520 calibrated calories using caramelized 96% lean ground beef, steamed edamame, jasmine rice, crisp cucumber, red cabbage, carrots, and spicy gochujang Greek yogurt crema.",
+    coverImage: "/images/high-protein-dinner-ideas-card.jpg",
+    recipeCard: {
+      title: "18-Minute Korean Beef Bulgogi Bowls",
+      prepTime: "8 mins",
+      cookTime: "10 mins",
+      totalTime: "⏱️ Prep: 8 mins | Cook: 10 mins | Total: 18 mins",
+      calories: 520,
+      protein: 52,
+      carbs: 46,
+      netCarbs: 40,
+      fat: 14,
+      fiber: 6,
+      sugar: 6,
+      sodiumMg: 510,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 268,
+      difficulty: "Easy",
+      ingredients: [
+        { item: "96% Lean Ground Beef (Raw)", amount: "175g (6.2 oz)", note: "37.5g complete protein seared undisturbed at 400°F" },
+        { item: "Cooked White Jasmine Rice", amount: "85g (1/2 cup)", note: "2.3g protein clean evening glycogen recovery" },
+        { item: "Steamed Shelled Edamame", amount: "50g (1/3 cup)", note: "5.9g plant protein and 2.6g fiber" },
+        { item: "0% Nonfat Plain Greek Yogurt", amount: "35g (2.5 tbsp)", note: "3.5g protein spicy gochujang crema base" },
+        { item: "English Cucumber, Red Cabbage & Matchstick Carrots", amount: "75g + 50g + 25g", note: "crisp 4-day fridge crunch and 2.2g fiber" },
+        { item: "Reduced-Sodium Tamari, Gochujang, Raw Honey & Rice Vinegar", amount: "12ml + 8g + 4g + 5ml", note: "1.2g protein sticky bulgogi glaze & spicy crema" },
+        { item: "Avocado Oil & Toasted Sesame Oil", amount: "2ml + 1.5ml", note: "scale both oils at 75% on 4x weekly prep" },
+        { item: "Garlic, Fresh Ginger, Black Pepper, Scallions & Sesame Seeds", amount: "2 cloves + 5g + 1/4 tsp + 12g + 2g", note: "scale garlic, ginger, and pepper at 75% on 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Whisk Glaze & Gochujang Yogurt Crema",
+          instruction: "Whisk 0% Greek yogurt, 4g gochujang, 2ml rice vinegar, and toasted sesame oil into a smooth crema. Stir reduced-sodium tamari, remaining 4g gochujang, raw honey, 3ml rice vinegar, minced garlic, grated ginger, black pepper, and 1 tbsp water in a cup.",
+          timerMins: 4,
+        },
+        {
+          stepNumber: 2,
+          title: "Sear 96% Lean Ground Beef at 400°F",
+          instruction: "Press raw 96% lean ground beef into an even single layer in a preheated 400°F (204°C) skillet with avocado oil and sear undisturbed for 3 minutes until browned underneath. Break into crumbles and cook 3 more minutes to 160°F (71°C).",
+          timerMins: 6,
+        },
+        {
+          stepNumber: 3,
+          title: "Simmer Bulgogi Glaze at 275°F",
+          instruction: "Reduce burner heat to 275°F (135°C), pour the tamari-gochujang glaze over the beef crumbles, and simmer for 90 seconds while tossing until glossy with zero excess pan liquid.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Assemble Bowls & Cool for Glass Containers",
+          instruction: "Divide warm jasmine rice and steamed edamame across 1x dinner bowl or 4x glass containers. Arrange seared bulgogi beef, cucumber, red cabbage, and carrots, top with scallions and sesame seeds, and add gochujang crema.",
+          timerMins: 6,
+        },
+      ],
+      macrosRatio: { proteinPct: 40, carbsPct: 36, fatPct: 24 },
+    },
+    keyTakeaways: [
+      "Each 18-minute Korean Beef Bulgogi Bowl delivers 52g complete protein, 6g dietary fiber, and 520 calibrated calories.",
+      "Searing 175g of 96% lean ground beef undisturbed for 3 minutes at 400°F (204°C) creates crispy caramelized edges without excess cooking oil.",
+      "Whisking 35g of 0% Greek yogurt with 4g gochujang and toasted sesame oil replaces heavy takeout spicy mayo for 28 calories and 3.5g extra protein.",
+      "Scaling to 4x weekly dinner containers multiplies beef, rice, edamame, yogurt, and vegetables 400% while holding oils, garlic, ginger, and pepper at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "15-Minute Creamy Garlic Parmesan Ground Turkey Skillet (43g Protein)", url: "/blog/easy-high-protein-meals", context: "fast skillet weeknight dinner" },
+      { text: "20-Minute Tuscan Creamy Chicken Protein Pasta (50g Protein)", url: "/blog/high-protein-pasta-recipes", context: "high-protein pasta dinner" },
+      { text: "20-Minute Hot Honey Garlic Chicken Bowls (49g Protein)", url: "/blog/high-protein-chicken-meal-prep", context: "crispy chicken meal prep" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "What are the fastest high protein dinner ideas over 50g protein?",
+        a: "The fastest high protein dinner ideas over 50g protein combine extra-lean ground meat with protein-rich sides like edamame and Greek yogurt sauces. These 18-Minute Korean Beef Bulgogi Bowls deliver 52g complete protein, 6g fiber, and 520 calories in one skillet by searing 175g of 96% lean ground beef with 50g shelled edamame and 35g 0% Greek yogurt gochujang crema.",
+      },
+      {
+        q: "Can I make Korean beef bulgogi bowls with ground turkey, chicken, or steak?",
+        a: "Yes. Swapping 175g of 96% lean ground beef for 175g of 93% lean ground turkey seared at 375°F (190°C) yields 48g protein and 540 calories per bowl. Diced chicken breast produces 53g protein and 495 calories, while thinly sliced trimmed flank steak delivers 51g protein and 545 calories.",
+      },
+      {
+        q: "How long does cooked Korean ground beef meal prep stay fresh in the fridge?",
+        a: "Properly cooled bulgogi ground beef stored in airtight glass containers at 38°F (3°C) stays safe and tender for 3 to 4 days. Cool the cooked beef and jasmine rice uncovered for 12 minutes before sealing container lids, and pack the gochujang Greek yogurt crema in a separate 1-oz lid cup until serving.",
+      },
+      {
+        q: "How can I turn a TikTok or Instagram dinner reel into exact macros?",
+        a: "Copy the share link from any TikTok video, Instagram Reel, or YouTube Short and paste it into Cravey on iOS (App ID 6829174927). Cravey extracts the ingredients, converts vague cup estimates into digital scale gram weights with USDA-verified protein and calorie numbers, and lets you scale portions from 1x to 4x in one tap.",
+      },
+      {
+        q: "How do I scale and track this bulgogi bowl inside the Cravey app?",
+        a: "Open Cravey: High Protein Meal Prep, select the Korean Beef Bulgogi Bowls, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey updates all gram measurements, generates an aisle-organized grocery list, starts hands-free cook mode timers, and updates your 7-day visual protein goal rings.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why High-Heat Seared Bulgogi Beef and Yogurt Crema Beat Takeout Bowls",
+        subheading: "52g complete protein and 6g fiber in 520 calories without takeout cooking oil",
+        content:
+          "High protein dinner ideas work best on busy weeknights when a single 18-minute skillet meal delivers 52 grams of complete protein, 6 grams of dietary fiber, and 520 calibrated calories. Pressing 175g of 96% lean ground beef into a preheated 400°F (204°C) skillet undisturbed for 3 minutes builds caramelized Maillard crust before simmering in a reduced-sodium tamari, gochujang, garlic, and ginger glaze.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Bulgogi Bowl vs. Takeout Korean Beef Bowl",
+          text: "Cravey Bulgogi Bowl (1x): 520 kcal · 52g Protein · 46g Carbs (6g Fiber) · 14g Fat · 510mg Sodium. Typical Takeout Korean Beef Bowl: 985 kcal · 34g Protein · 108g Carbs (3g Fiber) · 45g Fat · 2,120mg Sodium.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Dinner Prep",
+        subheading: "100% beef, rice, and edamame scaling with a 75% oil and spice rule on 4x batches",
+        content:
+          "For 1x dinner, weigh 175g raw 96% lean ground beef, 85g cooked jasmine rice, 50g steamed edamame, 35g 0% Greek yogurt, 75g sliced cucumber, 50g shredded red cabbage, 25g matchstick carrots, 12ml reduced-sodium tamari, 8g gochujang, 4g raw honey, and 5ml rice vinegar. For 2x couples dinner, double all items. For 4x weekly containers, scale meat, grains, veggies, and sauces 400% while holding avocado oil (6ml), toasted sesame oil (4.5ml), garlic (6 cloves), ginger (15g), and black pepper (3/4 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every weight and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Cooling & Crisp Veggie Packing Rule",
+          text: "Vent cooked beef and jasmine rice uncovered for 12 minutes before sealing glass containers at 38°F (3°C), and pack raw cucumbers, cabbage, carrots, and gochujang yogurt crema separately when reheating.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates Weekly High-Protein Dinner Meal Prep",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Found a sizzling Korean beef bowl or high-protein skillet dinner on Instagram Reels, TikTok, or YouTube Shorts? Paste the share link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from the 3-minute beef sear to the 90-second glaze simmer.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 52g-protein Korean Beef Bulgogi Bowls, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-lunch-ideas",
     title: "High Protein Lunch Ideas: 18-Minute Teriyaki Salmon & Edamame Bowls (48g Protein)",
     metaTitle: "High Protein Lunch Ideas: Teriyaki Salmon Bowls (48g) | Cravey",

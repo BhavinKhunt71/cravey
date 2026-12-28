@@ -137,5 +137,16 @@
     "primaryIntent": "Portable high-protein office and gym lunch bowls with 48g protein, 520 calories, and 1x-4x batch scaling",
     "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-lunch-ideas",
     "publishedAt": "2026-12-27"
+  },
+  {
+    "id": "kw-014",
+    "keyword": "high protein dinner ideas",
+    "searchVolumeUS": "10k - 100k",
+    "competition": "Medium",
+    "status": "published",
+    "targetRecipe": "18-Minute Korean Beef Bulgogi Bowls",
+    "primaryIntent": "Fast 18-minute high-protein weeknight dinner bowls with 52g protein, 520 calories, and 1x-4x batch scaling",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-dinner-ideas",
+    "publishedAt": "2026-12-28"
   }
 ]
