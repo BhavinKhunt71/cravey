@@ -148,5 +148,16 @@
     "primaryIntent": "Fast 18-minute high-protein weeknight dinner bowls with 52g protein, 520 calories, and 1x-4x batch scaling",
     "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-dinner-ideas",
     "publishedAt": "2026-12-28"
+  },
+  {
+    "id": "kw-015",
+    "keyword": "high protein overnight oats",
+    "searchVolumeUS": "10k - 100k",
+    "competition": "Medium",
+    "status": "published",
+    "targetRecipe": "7-Minute Chocolate PB Cup High Protein Overnight Oats",
+    "primaryIntent": "Grab-and-go Chocolate PB Cup overnight oats with 44g protein, 465 calories, 12g fiber, 0g added sugar, and 1x-4x batch scaling",
+    "publishedUrl": "https://cravey-omega.vercel.app/blog/high-protein-overnight-oats",
+    "publishedAt": "2026-12-31"
   }
 ]

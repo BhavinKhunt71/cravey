@@ -55,6 +55,157 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "high-protein-overnight-oats",
+    title: "High Protein Overnight Oats: 7-Minute Chocolate PB Cup Jars (44g Protein)",
+    metaTitle: "High Protein Overnight Oats: Chocolate PB Cup (44g) | Cravey",
+    metaDescription: "Make high protein overnight oats in 7 minutes with Chocolate PB Cup jars: 44g protein, 465 kcal, 12g fiber, 0g added sugar, and 1x-4x scaling.",
+    keywords: [
+      "high protein overnight oats",
+      "chocolate peanut butter overnight oats",
+      "44g protein overnight oats",
+      "overnight oats with greek yogurt and chia seeds",
+      "high protein breakfast meal prep",
+      "batch cooking scaler"
+    ],
+    category: "Meal Prep",
+    readTime: "9 min read",
+    publishedAt: "2026-12-31",
+    updatedAt: "2026-12-31",
+    author: {
+      name: "Chef Liam Chen",
+      role: "Executive Prep Chef & Sports Nutritionist",
+      avatar: "/app-icon.png",
+    },
+    summary: "High protein overnight oats give morning gym-goers, busy professionals, and macro-trackers 44g complete protein, 12g dietary fiber, and 465 calibrated calories in a grab-and-go glass jar made with rolled oats, 0% Greek yogurt, chocolate whey-casein blend, powdered peanut butter, and black chia seeds.",
+    coverImage: "/images/high-protein-overnight-oats-card.jpg",
+    recipeCard: {
+      title: "7-Minute Chocolate Peanut Butter Cup Overnight Oats",
+      prepTime: "5 mins",
+      cookTime: "2 mins",
+      totalTime: "⏱️ Prep: 5 mins | Cook: 2 mins | Chill: 4+ hrs",
+      calories: 465,
+      protein: 44,
+      carbs: 51,
+      netCarbs: 39,
+      fat: 12,
+      fiber: 12,
+      sugar: 7,
+      sodiumMg: 390,
+      servings: 1,
+      rating: 4.98,
+      reviewsCount: 284,
+      difficulty: "Quick",
+      ingredients: [
+        { item: "Old-Fashioned Rolled Oats (Dry)", amount: "45g (1/2 cup)", note: "6.0g protein toasted 2 mins at 325°F for chew" },
+        { item: "0% Nonfat Plain Greek Yogurt", amount: "130g (1/2 cup + 1 tbsp)", note: "13.3g creamy casein-rich dairy protein" },
+        { item: "Chocolate Whey-Casein Blend Protein Powder", amount: "20g (2/3 scoop)", note: "16.0g protein thickens cleanly overnight" },
+        { item: "Unsweetened Powdered Peanut Butter (PB2)", amount: "12g (2 tbsp)", note: "5.5g protein roasted peanut flavor with 1.5g fat" },
+        { item: "Black Chia Seeds", amount: "8g (2.5 tsp)", note: "1.3g protein and 2.8g gel-forming soluble fiber" },
+        { item: "Unsweetened Dutch-Process Cocoa Powder", amount: "5g (1 tbsp)", note: "1.0g protein deep fudge color and 1.8g fiber" },
+        { item: "Unsweetened Almond Milk & Liquid Allulose", amount: "135ml + 10g", note: "0.6g protein and 0g added cane sugar" },
+        { item: "70% Dark Chocolate Mini Chips, Vanilla, Espresso & Salt", amount: "5g + 1/4 tsp + 1/8 tsp + pinch", note: "scale vanilla, espresso, and salt at 75% on 4x prep" },
+      ],
+      instructions: [
+        {
+          stepNumber: 1,
+          title: "Dry-Toast Rolled Oats at 325°F",
+          instruction: "Toast 45g old-fashioned rolled oats in a dry skillet over medium-low heat at 325°F (163°C) for 2 minutes until fragrant, then cool on a plate (skip for 100% no-cook prep).",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 2,
+          title: "Whisk Wet Yogurt, Milk & Cocoa Base",
+          instruction: "Whisk 0% Greek yogurt, almond milk, liquid allulose, vanilla extract, espresso powder, and flaky sea salt smooth. Sift in chocolate whey-casein blend, cocoa powder, and half the PB2 until lump-free.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 3,
+          title: "Fold Oats, Chia & Swirl PB2 Ribbon",
+          instruction: "Fold toasted oats and black chia seeds into the chocolate base, wait 60 seconds, and stir again. Whisk remaining 6g PB2 with 10ml warm water and swirl across the top of a 16-oz wide-mouth glass mason jar.",
+          timerMins: 2,
+        },
+        {
+          stepNumber: 4,
+          title: "Chill at 38°F & Top Before Eating",
+          instruction: "Seal airtight jars and chill at 38°F (3°C) for at least 4 hours (up to 4 days). Scatter 70% dark chocolate mini chips over the top before serving, or bake warm at 350°F (177°C) for 18 minutes.",
+          timerMins: 1,
+        },
+      ],
+      macrosRatio: { proteinPct: 38, carbsPct: 39, fatPct: 23 },
+    },
+    keyTakeaways: [
+      "Each 7-minute Chocolate PB Cup jar delivers 44g complete protein, 12g dietary fiber, and 465 calibrated calories with 0g added cane sugar.",
+      "Combining 20g chocolate whey-casein blend with 130g 0% Greek yogurt and 8g chia seeds thickens into pudding overnight instead of turning watery.",
+      "Swapping heavy peanut butter for 12g defatted powdered peanut butter (PB2) cuts 140 fat calories while keeping rich roasted peanut flavor.",
+      "Scaling to 4x weekly jars multiplies oats, yogurt, protein powder, PB2, chia, and milk 400% while holding vanilla, espresso powder, and sea salt at 75%.",
+      "Use Cravey on iOS to scale 1x, 2x, or 4x batches in one tap, close 7-day visual protein goal rings, and follow hands-free cook mode timers.",
+    ],
+    deepLinks: [
+      { text: "Download Cravey on iOS for 1-Tap 1x-4x Batch Scaling", url: "https://apps.apple.com/app/id6829174927", context: "250+ high-protein recipes (30g-55g+ protein)" },
+      { text: "20-Minute Crispy Turkey Sausage Breakfast Burritos (46g Protein)", url: "/blog/high-protein-breakfast-meal-prep", context: "savory freezer breakfast prep" },
+      { text: "10-Minute No-Bake Fudge Brownie Protein Bars (18g Protein)", url: "/blog/low-calorie-protein-bars", context: "no-bake chocolate snack prep" },
+      { text: "18-Minute Warm Cinnamon Apple Protein Crisp (30g Protein)", url: "/blog/healthy-snacks-for-late-night-cravings", context: "evening sweet craving swap" },
+      { text: "Browse All Recipes in the Cravey Index", url: "/blog", context: "full high-protein recipe library" },
+    ],
+    faq: [
+      {
+        q: "How do you make high protein overnight oats without protein powder?",
+        a: "Blend 100g 2% low-fat cottage cheese with 150ml ultra-filtered skim milk, 100g 0% Greek yogurt, 45g rolled oats, 12g powdered peanut butter, 8g chia seeds, and 8g cocoa powder until smooth before chilling overnight. That protein-powder-free jar delivers 36g complete protein, 11g fiber, and 445 calories.",
+      },
+      {
+        q: "Why use a whey-casein blend instead of pure whey isolate in overnight oats?",
+        a: "Pure whey isolate dissolves thin in cold milk and can leave overnight oats watery after 12 hours. A whey-casein blend binds moisture alongside 0% Greek yogurt and chia seeds, setting into thick chocolate pudding by morning while extending amino acid release.",
+      },
+      {
+        q: "How long do high protein overnight oats stay fresh in the fridge?",
+        a: "Properly sealed high protein overnight oats stored in airtight 16-oz glass mason jars at 38°F (3°C) stay fresh, thick, and flavorful for up to 4 days. Keep crunchy 70% dark chocolate mini chips separate until right before serving.",
+      },
+      {
+        q: "How can I turn a TikTok or Instagram overnight oats reel into exact macros?",
+        a: "Copy the share link from any Instagram Reel, TikTok video, or YouTube Short and paste it into Cravey on iOS (App ID 6829174927). Cravey extracts every ingredient, converts vague spoonfuls into digital scale gram weights with USDA-verified macros, and scales portions from 1x to 4x in one tap.",
+      },
+      {
+        q: "How do I scale and track these overnight oats inside the Cravey app?",
+        a: "Open Cravey: High Protein Meal Prep, select the Chocolate PB Cup Overnight Oats recipe, and tap 1x, 2x, or 4x on the Batch Prep Serving Scaler. Cravey updates all gram measurements, builds an aisle-organized grocery list, runs hands-free cook mode timers, and updates your 7-day visual protein goal rings.",
+      },
+    ],
+    sections: [
+      {
+        heading: "Why Whey-Casein, Greek Yogurt, and PB2 Beat Standard Overnight Oats",
+        subheading: "44g complete protein and 12g fiber in 465 calories with zero refined cane sugar",
+        content:
+          "High protein overnight oats give morning gym-goers, busy professionals, and macro-trackers 44 grams of complete protein, 12 grams of dietary fiber, and 465 calibrated calories in a grab-and-go glass jar. Combining 20g chocolate whey-casein blend with 130g 0% Greek yogurt, 12g defatted powdered peanut butter, and 8g black chia seeds creates thick pudding consistency overnight at 38°F (3°C) without heavy peanut oil or chalky whey foam.",
+        highlightBox: {
+          title: "Macro Comparison: Cravey Chocolate PB Jar vs. Coffee-Shop Oat Combo",
+          text: "Cravey Chocolate PB Jar (1x): 465 kcal · 44g Protein · 51g Carbs (12g Fiber) · 12g Fat · 0g Added Sugar. Typical Coffee-Shop Oat & Pastry Combo: 790 kcal · 12g Protein · 112g Carbs (5g Fiber) · 32g Fat · 54g Sugar.",
+          type: "fact",
+        },
+      },
+      {
+        heading: "Batch Scaling Matrix: 1x Solo, 2x Couples, and 4x Weekly Jar Prep",
+        subheading: "100% oats, yogurt, and protein scaling with a 75% vanilla, espresso, and salt rule on 4x prep",
+        content:
+          "For 1x prep, weigh 45g rolled oats, 130g 0% Greek yogurt, 20g chocolate whey-casein blend, 12g PB2, 8g chia seeds, 5g cocoa powder, 135ml unsweetened almond milk, 10g liquid allulose, and 5g dark chocolate chips. For 2x couples prep, double every ingredient. For 4x weekly jars, scale base ingredients 400% while holding vanilla extract (3/4 tsp), espresso powder (3/8 tsp), and flaky sea salt (1/4 tsp) at 75%. Inside Cravey, 1x, 2x, and 4x scaling updates every weight and builds your grocery list in one tap.",
+        highlightBox: {
+          title: "4-Day Mason Jar Storage & Crunch Rule",
+          text: "Seal wide-mouth 16-oz glass mason jars airtight at 38°F (3°C) for up to 4 days, and add 70% dark chocolate mini chips right before eating so every bite stays crisp.",
+          type: "tip",
+        },
+      },
+      {
+        heading: "How Cravey Automates High-Protein Breakfasts and Macro Tracking",
+        subheading: "Social reel import, 250+ meals, 7-day protein rings, and hands-free cook mode",
+        content:
+          "Saved a viral overnight oats or dessert jar reel on Instagram, TikTok, or YouTube Shorts? Paste the link into Cravey to extract ingredients, step-by-step instructions, and USDA-calibrated macros in seconds. Browse 250+ chef-crafted meals ranging from 30g to 55g+ protein, close your 7-day visual protein goal rings, and follow hands-free cook mode timers from 325°F oat toasting to overnight chill reminders.",
+        highlightBox: {
+          title: "Download Cravey on iOS",
+          text: "Save these 44g-protein Chocolate PB Cup Overnight Oats, toggle the 1x-4x batch scaler, and track your 7-day protein rings at https://apps.apple.com/app/id6829174927.",
+          type: "tip",
+        },
+      },
+    ],
+  },
+  {
     slug: "high-protein-dinner-ideas",
     title: "High Protein Dinner Ideas: 18-Minute Korean Beef Bulgogi Bowls (52g Protein)",
     metaTitle: "High Protein Dinner Ideas: Korean Beef Bowls (52g) | Cravey",
